@@ -10,6 +10,8 @@ Ecological Concepts and Definitions
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
     :uppercase:
 
     eradication introduced invasive native species
@@ -24,5 +26,8 @@ Mechanisms of Introduction and Ecological Impact
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     biological competition control level resource trophic

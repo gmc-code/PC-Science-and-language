@@ -10,6 +10,8 @@ History of Classification and Microscopy
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
     :uppercase:
 
     microscope microorganisms
@@ -24,6 +26,9 @@ The Animal Kingdom
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     phylum invertebrates vertebrates
 
@@ -37,6 +42,9 @@ The Plant Kingdom
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     angiosperms gymnosperms spores pollination
 
@@ -50,6 +58,9 @@ The Protist Kingdom
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     protista protozoa
 
@@ -63,6 +74,9 @@ The Fungi Kingdom
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     fungi yeasts
 
@@ -76,5 +90,8 @@ The Monera Kingdom and Three Domains
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     monera bacteria archaea

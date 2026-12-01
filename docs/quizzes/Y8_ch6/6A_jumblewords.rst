@@ -10,6 +10,8 @@ Summary of Key Concepts 1
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
     :uppercase:
 
     energy potential kinetic
@@ -25,6 +27,9 @@ Summary of Key Concepts 2
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     thermal energy chemical gravitational potential
 
@@ -38,6 +43,9 @@ Summary of Key Concepts 3
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     elastic stretched bonds raised vibrating
 

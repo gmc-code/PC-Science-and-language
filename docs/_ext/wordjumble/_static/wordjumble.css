@@ -12,7 +12,8 @@
 }
 
 .wordjumble-btn-score,
-.wordjumble-btn-reset {
+.wordjumble-btn-reset,
+.wordjumble-btn-auto {
   padding: 0.45rem 0.9rem;
   font-size: 0.95rem;
   font-weight: 500;
@@ -148,7 +149,7 @@
 /* Jumbled word label styling */
 .wj-word {
   font-weight: 500;
-  font-size: 16px;
+  font-size: calc(16px * var(--wj-scale, 1));
   padding: 0.2rem 0.2rem;
   /* background-color: #f1f5f9; */
   border-radius: 4px;
@@ -159,7 +160,7 @@
 /* Input field sizing for 25 characters */
 .wj-input {
   font-family: inherit;
-  font-size: 18px !important;       /* Explicit 16px font */
+  font-size: calc(18px * var(--wj-scale, 1)) !important;
   width: 25ch !important;           /* Comfortably handles 25 characters */
   max-width: 100%;                  /* Responsive safeguard */
   padding: 0.2rem 0.2rem;          /* Compact vertical padding */
@@ -195,7 +196,7 @@
 }
 
 .wj-correct-answer {
-  font-size: 16px;
+  font-size: calc(16px * var(--wj-scale, 1));
   font-weight: 600;
   color: #15803d;
   margin-left: 0.3em;
@@ -221,7 +222,7 @@
 .wj-tiles {
   display: inline-flex;
   flex-wrap: wrap;
-  gap: 0.3rem;
+  gap: 1px;
   padding: 0.3rem;
   border-radius: 8px;
   border: 2px solid transparent;
@@ -233,11 +234,11 @@
   align-items: center;
   justify-content: center;
   width: 2.1em;
-  height: 2.3em;
+  height: 2.0em;
   padding: 0;
   margin: 0;
   font-family: "Consolas", "Courier New", Courier, monospace;
-  font-size: 20px;
+  font-size: calc(20px * var(--wj-scale, 1) * var(--wj-fit, 1));
   font-weight: 700;
   color: #0f172a;
   background: #e2e8f0;
@@ -314,7 +315,7 @@
   margin-left: 0.3rem;
   color: #15803d;
   font-weight: 700;
-  font-size: 22px;
+  font-size: calc(22px * var(--wj-scale, 1));
 }
 .wj-tile-item .wj-correct-answer { align-self: center; }
 
@@ -324,3 +325,26 @@
 
 /* :uppercase: - typed answers are shown in capitals too */
 .wj-uppercase .wj-input { text-transform: uppercase; }
+
+/* :fit: - long words stay on one line; tiles get narrower, then smaller (see wordjumble.js) */
+.wj-fit .wj-tiles { flex-wrap: nowrap; }
+.wj-fit .wj-tiles.wj-tight .wj-tile {
+  width: 1.6em;
+  border-width: 1.5px;
+  border-bottom-width: 3px;
+  border-radius: 5px;
+}
+
+/* Auto feedback toggle: correct words are marked as soon as they are done */
+.wordjumble-btn-auto {
+  background-color: #ffffff;
+  color: #475569;
+  border-color: #cbd5e1;
+}
+.wordjumble-btn-auto:hover { background-color: #f8fafc; color: #1e293b; }
+.wordjumble-btn-auto[aria-pressed="true"] {
+  background-color: #dcfce7;
+  color: #15803d;
+  border-color: #22c55e;
+}
+.wordjumble-btn-auto:disabled { opacity: 0.5; cursor: not-allowed; }

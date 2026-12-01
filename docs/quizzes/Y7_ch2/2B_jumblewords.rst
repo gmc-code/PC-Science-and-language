@@ -10,6 +10,8 @@ The Criteria for Life
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
     :uppercase:
 
     dead respiration sensitivity
@@ -24,6 +26,9 @@ Linnaean Classification and Naming
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     binomial classification genus kingdom name species
 
@@ -37,5 +42,8 @@ Relatedness and Common Ancestors
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     ancestor common relatedness traits

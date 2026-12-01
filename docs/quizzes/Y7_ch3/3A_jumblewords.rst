@@ -10,6 +10,8 @@ Ecosystems and Environmental Factors
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
     :uppercase:
 
     abiotic biotic ecosystem factor organism
@@ -24,6 +26,9 @@ Energy Flow and Trophic Roles
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     autotroph carnivore decomposer herbivore heterotroph omnivore
 
@@ -37,5 +42,8 @@ Ecosystem Interactions
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     competition predator prey resource

@@ -8,6 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (inputs.length === 0 && tileItems.length === 0) return;
 
     if (tileItems.length > 0) setupTiles(block, tileItems);
+    if (tileItems.length > 0 && block.classList.contains("wj-fit")) setupFit(tileItems);
 
     // Build Control Panel UI
     const panel = document.createElement("div");
@@ -27,15 +28,105 @@ document.addEventListener("DOMContentLoaded", () => {
     scoreBadge.className = "wordjumble-output";
     scoreBadge.style.display = "none";
 
+    const btnAuto = document.createElement("button");
+    btnAuto.type = "button";
+    btnAuto.className = "wordjumble-btn-auto";
+    btnAuto.title = "Mark each word correct as soon as you get it right";
+
     panel.appendChild(btnScore);
     panel.appendChild(btnReset);
+    panel.appendChild(btnAuto);
     panel.appendChild(scoreBadge);
     block.appendChild(panel);
+
+    /* ---------- Auto feedback: mark words correct as they are done ---------- */
+    let autoOn = block.dataset.autoFeedback === "true";
+    const totalWords = inputs.length + tileItems.length;
+    const norm = (s) => (s || "").trim().toLowerCase();
+
+    function showAutoState() {
+      btnAuto.setAttribute("aria-pressed", autoOn ? "true" : "false");
+      btnAuto.textContent = autoOn ? "Auto feedback: On" : "Auto feedback: Off";
+    }
+
+    function updateProgress() {
+      if (!autoOn || block.dataset.disabled === "true") return;
+      const done = block.querySelectorAll(".wj-live").length;
+      scoreBadge.className = "wordjumble-output";
+      scoreBadge.style.display = "inline-block";
+      if (done === totalWords) {
+        scoreBadge.textContent = `All ${totalWords} correct!`;
+        scoreBadge.classList.add("high");
+      } else {
+        scoreBadge.textContent = `${done} / ${totalWords} correct`;
+      }
+    }
+
+    function liveInput(input) {
+      if (!autoOn || block.dataset.disabled === "true" || input.disabled) return;
+      if (norm(input.value) !== "" && norm(input.value) === norm(input.dataset.answer)) {
+        input.classList.add("wj-correct", "wj-live");
+        input.disabled = true;
+      }
+    }
+
+    function liveTiles(item) {
+      if (!item || !autoOn || block.dataset.disabled === "true") return;
+      if (item.classList.contains("wj-live")) return;
+      const current = Array.from(item.querySelectorAll(".wj-tile")).map((t) => t.textContent).join("");
+      if (current === item.dataset.answer) {
+        item.classList.add("wj-correct", "wj-live");
+        item.querySelectorAll("button.wj-tile").forEach((t) => {
+          t.classList.remove("wj-selected");
+          t.disabled = true;
+        });
+      }
+    }
+
+    function liveAll() {
+      inputs.forEach(liveInput);
+      tileItems.forEach(liveTiles);
+      updateProgress();
+    }
+
+    function clearLive() {
+      block.querySelectorAll(".wj-live").forEach((el) => {
+        el.classList.remove("wj-correct", "wj-live");
+        if (el.matches("input")) el.disabled = false;
+        el.querySelectorAll("button.wj-tile").forEach((t) => (t.disabled = false));
+      });
+    }
+
+    inputs.forEach((input) =>
+      input.addEventListener("input", () => {
+        liveInput(input);
+        updateProgress();
+      })
+    );
+    block.addEventListener("wj-change", (e) => {
+      liveTiles(e.target.closest(".wj-tile-item"));
+      updateProgress();
+    });
+
+    btnAuto.addEventListener("click", () => {
+      autoOn = !autoOn;
+      showAutoState();
+      if (autoOn) {
+        liveAll();
+      } else if (block.dataset.disabled !== "true") {
+        clearLive();
+        scoreBadge.style.display = "none";
+      }
+    });
+
+    showAutoState();
+    if (autoOn) liveAll();
 
     // Scoring Listener
     btnScore.addEventListener("click", () => {
       block.dataset.disabled = "true";
       btnScore.disabled = true;
+      btnAuto.disabled = true;
 
       let correctCount = 0;
       const totalTargets = inputs.length + tileItems.length;
@@ -84,6 +175,7 @@ document.addEventListener("DOMContentLoaded", () => {
     btnReset.addEventListener("click", () => {
       block.dataset.disabled = "false";
       btnScore.disabled = false;
+      btnAuto.disabled = false;
 
       block.querySelectorAll(".wj-correct-answer").forEach((badge) => badge.remove());
 
@@ -94,7 +186,7 @@ document.addEventListener("DOMContentLoaded", () => {
       });
 
       tileItems.forEach((item) => {
-        item.classList.remove("wj-correct", "wj-incorrect");
+        item.classList.remove("wj-correct", "wj-incorrect", "wj-live");
         const row = item.querySelector(".wj-tiles");
         (item._startOrder || []).forEach((t) => row.appendChild(t));
         item.querySelectorAll("button.wj-tile").forEach((t) => (t.disabled = false));
@@ -102,8 +194,43 @@ document.addEventListener("DOMContentLoaded", () => {
       clearSelection(block);
 
       scoreBadge.style.display = "none";
+      updateProgress();
     });
   });
+
+  /* ------------------------------------------------------------------
+     :fit: - keep each word on one line. If a word is too wide, first make
+     its tiles narrower (wj-tight), then shrink its letters until it fits.
+     ------------------------------------------------------------------ */
+  function setupFit(tileItems) {
+    const MIN_FIT = 0.4;
+
+    function fitOne(item) {
+      const row = item.querySelector(".wj-tiles");
+      if (!row) return;
+      row.classList.remove("wj-tight");
+      row.style.removeProperty("--wj-fit");
+      const available = item.clientWidth;
+      if (!available || row.scrollWidth <= available) return;
+
+      row.classList.add("wj-tight");
+      let fit = 1;
+      for (let i = 0; i < 4 && row.scrollWidth > available && fit > MIN_FIT; i++) {
+        fit = Math.max(MIN_FIT, fit * (available / row.scrollWidth) * 0.98);
+        row.style.setProperty("--wj-fit", fit.toFixed(3));
+      }
+    }
+
+    const fitAll = () => tileItems.forEach(fitOne);
+    fitAll();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitAll);
+
+    let timer = null;
+    window.addEventListener("resize", () => {
+      clearTimeout(timer);
+      timer = setTimeout(fitAll, 100);
+    });
+  }
 
   function addAnswerBadge(parent, answer) {
     const answerBadge = document.createElement("span");
@@ -163,6 +290,7 @@ document.addEventListener("DOMContentLoaded", () => {
         selected.classList.remove("wj-selected");
         swapNodes(selected, tile);
         flash([selected, tile]);
+        row.dispatchEvent(new Event("wj-change", { bubbles: true }));
       } else {
         // Different word: move the selection to this tile
         selected.classList.remove("wj-selected");
@@ -233,7 +361,10 @@ document.addEventListener("DOMContentLoaded", () => {
         document.removeEventListener("pointercancel", onUp);
         tile.style.transform = "";
         tile.classList.remove("wj-dragging");
-        if (dragging) flash([tile]);
+        if (dragging) {
+          flash([tile]);
+          row.dispatchEvent(new Event("wj-change", { bubbles: true }));
+        }
         else handleTap(tile, row);
       }
 

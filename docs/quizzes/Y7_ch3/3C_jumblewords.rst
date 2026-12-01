@@ -10,6 +10,8 @@ Understanding Microorganisms
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
     :uppercase:
 
     microorganism microscopic monera protista
@@ -24,6 +26,9 @@ Microbial Producers and Consumers
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     heterotroph phytoplankton producer
 
@@ -37,5 +42,8 @@ Microbial Decomposers and Nutrient Cycling
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     cycling decomposer detritus nutrient

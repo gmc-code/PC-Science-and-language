@@ -10,6 +10,8 @@ Summary of Key Concepts 1
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
     :uppercase:
 
     series parallel pathway branches
@@ -25,6 +27,9 @@ Summary of Key Concepts 2
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     current voltage switch battery
 
@@ -38,5 +43,8 @@ Summary of Key Concepts 3
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     independently breaker appliances circuit

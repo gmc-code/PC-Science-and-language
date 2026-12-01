@@ -10,6 +10,8 @@ Summary of Key Concepts 1
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
     :uppercase:
 
     conservation transfer transformation changes moves
@@ -24,6 +26,9 @@ Summary of Key Concepts 2
     :keep-last:
     :letters: 2
     :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
 
     flow diagrams sankey input arrows
 

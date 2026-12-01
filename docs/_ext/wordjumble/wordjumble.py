@@ -21,12 +21,16 @@ def visit_wordjumble_html(self, node):
     style_class = f"wj-style-{chosen_style}"
     tiles_class = "wj-mode-tiles" if node.get("tiles") else ""
     upper_class = "wj-uppercase" if node.get("uppercase") else ""
+    fit_class = "wj-fit" if node.get("fit") else ""
 
     classes = " ".join(
-        filter(None, ["wordjumble-block", theme_class, color_class, style_class, tiles_class, upper_class])
+        filter(None, ["wordjumble-block", theme_class, color_class, style_class, tiles_class, upper_class, fit_class])
     )
 
-    self.body.append(f'<div class="{classes}">')
+    scale = node.get("scale", 1)
+    style_attr = f' style="--wj-scale: {scale}"' if scale != 1 else ""
+    auto_attr = ' data-auto-feedback="true"' if node.get("auto_feedback") else ""
+    self.body.append(f'<div class="{classes}"{style_attr}{auto_attr}>')
     self.body.append(
         f'<div class="wordjumble-instructions">{node.get("instructions", "")}</div>'
     )
@@ -55,6 +59,9 @@ class WordJumbleDirective(SphinxDirective):
         "style": directives.unchanged,
         "tiles": directives.flag,  # Show each word as coloured letter tiles to swap/drag
         "uppercase": directives.flag,  # Show all words (and answers) in capital letters
+        "auto-feedback": directives.flag,  # Start with Auto feedback switched on
+        "fit": directives.flag,  # Shrink the tiles of long words so each word fits on one line
+        "size": directives.unchanged,  # small, medium, large, x-large, xx-large or a % such as 150%
     }
 
     def _jumble_word(self, word, num_letters, keep_first, keep_first_two, keep_last, shuffle_mode):
@@ -207,6 +214,26 @@ class WordJumbleDirective(SphinxDirective):
             f'</span>'
         )
 
+    SIZES = {"small": 0.85, "medium": 1, "large": 1.3, "x-large": 1.6, "xx-large": 2}
+
+    def _scale(self, value):
+        """:size: as a name or a percentage (e.g. 150%) -> scale factor."""
+        text = (value or "medium").strip().lower().replace("xlarge", "x-large")
+        if text in self.SIZES:
+            return self.SIZES[text]
+        try:
+            number = float(text.rstrip("%"))
+            if text.endswith("%") or number > 4:
+                number /= 100
+            if 0.5 <= number <= 4:
+                return round(number, 3)
+        except ValueError:
+            pass
+        raise self.error(
+            f'wordjumble: unknown :size: "{value}". Use small, medium, large, '
+            'x-large, xx-large or a percentage such as 150%.'
+        )
+
     def run(self):
         full_text = "\n".join(self.content)
         node = wordjumble_node()
@@ -242,6 +269,10 @@ class WordJumbleDirective(SphinxDirective):
 
         use_tiles = "tiles" in self.options
         node["tiles"] = use_tiles
+
+        node["fit"] = "fit" in self.options
+        node["auto_feedback"] = "auto-feedback" in self.options
+        node["scale"] = self._scale(self.options.get("size", "medium"))
 
         use_uppercase = "uppercase" in self.options
         node["uppercase"] = use_uppercase
