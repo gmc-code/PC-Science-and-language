@@ -1,8 +1,9 @@
-===================================
-6A Forms of Energy Jumblewords
-===================================
+========================================
+6A Forms of energy Jumblewords
+========================================
 
-Summary of Key Concepts 1
+
+Key Words 1
 =========================
 
 .. wordjumble::
@@ -14,12 +15,11 @@ Summary of Key Concepts 1
     :fit:
     :uppercase:
 
-    energy potential kinetic
+    vibration infrared photons slingshot
 
 ----
 
-
-Summary of Key Concepts 2
+Key Words 2
 =========================
 
 .. wordjumble::
@@ -31,12 +31,12 @@ Summary of Key Concepts 2
     :fit:
     :uppercase:
 
-    thermal energy chemical gravitational potential
+    energy potential kinetic gravitational
 
 ----
 
-Summary of Key Concepts 3
-==============================
+Key Words 3
+=========================
 
 .. wordjumble::
     :keep-first:
@@ -47,5 +47,36 @@ Summary of Key Concepts 3
     :fit:
     :uppercase:
 
-    elastic stretched bonds raised vibrating
+    chemical elastic nuclear
 
+----
+
+Key Words 4
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    electrical thermal heat
+
+----
+
+Key Words 5
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    sound light compressed

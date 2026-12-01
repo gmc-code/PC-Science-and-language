@@ -1,0 +1,64 @@
+===================================
+1D.1 Evaluating a Method
+===================================
+
+Validity
+===================================================
+
+* Validity is how well an investigation tests what it was designed to test.
+* An investigation is invalid if more than one variable is changed at a time.
+* Uncontrolled variables can affect the results and reduce validity.
+* Methods and models have limitations that should be identified when evaluating.
+
+* **Key Terms:**
+
+  * **Validity**: How well an investigation tests what it was designed to test.
+  * **Evaluate**: To reflect on and judge the quality of a method or data.
+  * **Uncontrolled Variable**: A variable that was not kept the same and may have affected the results.
+  * **Limitation**: A feature of a method or model that prevents it from perfectly representing the real world.
+
+
+.. cloze::
+
+    1. Methods and models have @@limitations@@ that should be identified when evaluating.
+    2. An investigation is invalid if more than one @@variable@@ is changed at a time.
+    3. @@Validity@@ is how well an investigation tests what it was designed to test.
+    4. @@Uncontrolled@@ variables can affect the results and reduce validity.
+
+----
+
+Bias and Data Quality
+===================================================
+
+* Bias is when personal ideas or wishes affect how results are collected or interpreted.
+* Peer review is when other experts check work before it is published.
+* High-quality data is complete, consistent, accurate and precise.
+
+* **Key Terms:**
+
+  * **Bias**: When personal ideas or wishes affect how results are collected or interpreted.
+  * **Peer Review**: Evaluation of scientific work by other experts before it is published.
+  * **Data Quality**: How complete, consistent, accurate and precise a set of data is.
+
+
+.. cloze::
+
+    1. High-quality data is complete, @@consistent@@, accurate and precise.
+    2. @@Bias@@ is when personal ideas or wishes affect how results are collected or interpreted.
+    3. @@Peer review@@ is when other experts check work before it is published.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Validity@@: How well an investigation tests what it was designed to test.
+    2. @@Evaluate@@: To reflect on and judge the quality of a method or data.
+    3. @@Bias@@: When personal ideas or wishes affect how results are collected or interpreted.
+    4. @@Peer review@@: Evaluation of scientific work by other experts before it is published.
+    5. @@Uncontrolled variable@@: A variable that was not kept the same and may have affected the results.
+    6. @@Data quality@@: How complete, consistent, accurate and precise a set of data is.
+    7. @@Limitation@@: A feature of a method or model that prevents it from perfectly representing the real world.
+

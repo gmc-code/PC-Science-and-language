@@ -1,0 +1,81 @@
+===================================
+4C Compounds and Mixtures
+===================================
+
+Compounds
+===================================================
+
+* A compound is made of two or more different elements chemically bonded.
+* Compounds have different properties from the elements that form them.
+* A chemical formula shows the type and number of atoms.
+* H₂O has two hydrogen atoms and one oxygen atom.
+
+* **Key Terms:**
+
+  * **Compound**: A substance made of two or more different elements chemically bonded together in fixed ratios.
+  * **Chemical Formula**: Symbols and numbers that show the type and number of atoms in a substance.
+  * **Molecular Compound**: A molecule made of two or more different non-metal elements bonded together.
+
+
+.. cloze::
+
+    1. A @@compound@@ is made of two or more different elements chemically bonded.
+    2. Compounds have @@different@@ properties from the elements that form them.
+    3. A chemical @@formula@@ shows the type and number of atoms.
+    4. H₂O has two @@hydrogen@@ atoms and one oxygen atom.
+
+----
+
+Mixtures
+===================================================
+
+* A mixture contains substances that are combined but not chemically bonded.
+* In a solution, the solute dissolves in the solvent.
+* A homogeneous mixture is evenly mixed throughout.
+* In a suspension, insoluble particles settle to the bottom.
+* In a colloid, insoluble particles stay spread through the liquid.
+
+* **Key Terms:**
+
+  * **Mixture**: Two or more substances that are combined but not chemically bonded.
+  * **Solution**: A mixture where a solute is evenly dissolved in a solvent.
+  * **Solute**: The substance that dissolves in a solution.
+  * **Solvent**: The substance that the solute dissolves in.
+  * **Homogeneous Mixture**: A mixture that is evenly mixed throughout.
+  * **Heterogeneous Mixture**: A mixture whose parts are not evenly spread and are often visible.
+  * **Suspension**: A cloudy mixture with insoluble particles that settle to the bottom.
+  * **Colloid**: A cloudy mixture with insoluble particles that stay spread through the liquid.
+  * **Insoluble**: Unable to dissolve.
+
+
+.. cloze::
+
+    1. In a @@colloid@@, insoluble particles stay spread through the liquid.
+    2. In a @@suspension@@, insoluble particles settle to the bottom.
+    3. A @@mixture@@ contains substances that are combined but not chemically bonded.
+    4. A @@homogeneous@@ mixture is evenly mixed throughout.
+    5. In a solution, the @@solute@@ dissolves in the solvent.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Compound@@: A substance made of two or more different elements chemically bonded together in fixed ratios.
+    2. @@Chemical formula@@: Symbols and numbers that show the type and number of atoms in a substance.
+    3. @@Molecular compound@@: A molecule made of two or more different non-metal elements bonded together.
+    4. @@Mixture@@: Two or more substances that are combined but not chemically bonded.
+    5. @@Solution@@: A mixture where a solute is evenly dissolved in a solvent.
+    6. @@Solute@@: The substance that dissolves in a solution.
+
+.. cloze::
+
+    1. @@Solvent@@: The substance that the solute dissolves in.
+    2. @@Homogeneous mixture@@: A mixture that is evenly mixed throughout.
+    3. @@Heterogeneous mixture@@: A mixture whose parts are not evenly spread and are often visible.
+    4. @@Suspension@@: A cloudy mixture with insoluble particles that settle to the bottom.
+    5. @@Colloid@@: A cloudy mixture with insoluble particles that stay spread through the liquid.
+    6. @@Insoluble@@: Unable to dissolve.
+

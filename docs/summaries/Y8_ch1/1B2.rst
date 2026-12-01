@@ -1,0 +1,68 @@
+===================================
+1B.2 Developing a Method
+===================================
+
+Writing a Method
+===================================================
+
+* A method gives clear, step-by-step instructions for an investigation.
+* Only the independent variable should change; all controlled variables are kept the same.
+* A control group is not experimented on and is used for comparison.
+* A method is both a plan and a record of what actually happened.
+
+* **Key Terms:**
+
+  * **Method**: Clear step-by-step instructions for an investigation, also called a procedure.
+  * **Controlled Variable**: A variable that is kept the same so it does not affect the results.
+  * **Control Group**: A group that is not experimented on and is used for comparison.
+
+
+.. cloze::
+
+    1. A method is both a plan and a @@record@@ of what actually happened.
+    2. A @@control group@@ is not experimented on and is used for comparison.
+    3. Only the independent variable should change; all @@controlled@@ variables are kept the same.
+    4. A @@method@@ gives clear, step-by-step instructions for an investigation.
+
+----
+
+Quality Methods and Models
+===================================================
+
+* Results are repeatable when the same scientist gets the same results again.
+* Results are reproducible when another scientist gets the same results.
+* An assumption is something accepted as true without being checked.
+* Physical models and simulations represent real systems but have limitations.
+
+* **Key Terms:**
+
+  * **Repeatable**: Describes results that are the same when the original scientist does the investigation again.
+  * **Reproducible**: Describes results that are the same when another scientist does the investigation.
+  * **Assumption**: Something that is accepted as true without being checked.
+  * **Physical Model**: A physical object that represents a real object or system.
+  * **Simulation**: A model, often on a computer, that imitates a real process.
+
+
+.. cloze::
+
+    1. Physical models and @@simulations@@ represent real systems but have limitations.
+    2. Results are @@reproducible@@ when another scientist gets the same results.
+    3. An @@assumption@@ is something accepted as true without being checked.
+    4. Results are @@repeatable@@ when the same scientist gets the same results again.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Method@@: Clear step-by-step instructions for an investigation, also called a procedure.
+    2. @@Controlled variable@@: A variable that is kept the same so it does not affect the results.
+    3. @@Control group@@: A group that is not experimented on and is used for comparison.
+    4. @@Repeatable@@: Describes results that are the same when the original scientist does the investigation again.
+    5. @@Reproducible@@: Describes results that are the same when another scientist does the investigation.
+    6. @@Assumption@@: Something that is accepted as true without being checked.
+    7. @@Physical model@@: A physical object that represents a real object or system.
+    8. @@Simulation@@: A model, often on a computer, that imitates a real process.
+

@@ -1,55 +1,96 @@
-====================================
-7B: Series and Parallel Circuits
-====================================
+=====================================
+7B Interactions at Plate Boundaries
+=====================================
 
-Summary of Key Concepts
-----------------------------------------
+Types of Plate Boundaries
+===================================================
 
-* Current only flows in a closed circuit with an unbroken path.
-* A conductor is a material that allows electric current to flow through it easily.
-* The simplest electric circuit contains a power supply, connecting wires, and a load.
-* A power supply, such as a battery, provides the voltage that pushes current around a circuit.
-* Voltage is the electrical push that moves energy, and it is measured in volts using a voltmeter.
-* A voltmeter is connected in parallel, across a component.
-* Current is the flow of electric charge, and it is measured in amps using an ammeter.
-* An ammeter is connected in series with the components.
-* Resistance opposes the flow of electric current, reducing the current in a circuit.
-* Opening a switch breaks the circuit loop and causes all electrical current to stop.
-* A multimeter can measure voltage, current, and resistance.
+* At a divergent boundary, plates move apart and new crust forms.
+* At a convergent boundary, plates move towards each other.
+* At a transform boundary, plates slide past each other.
+* Plates move only a few centimetres each year.
 
 * **Key Terms:**
 
-  * **Conductor**: A material that lets current flow easily.
-  * **Load**: A component that transforms electrical energy into other forms.
-  * **Voltage**: The electrical push, measured in volts.
-  * **Current**: The flow of electric charge, measured in amps.
-  * **Resistance**: How much a component reduces current.
+  * **Plate Boundary**: The place where two tectonic plates meet.
+  * **Divergent Boundary**: A plate boundary where two plates move apart.
+  * **Convergent Boundary**: A plate boundary where two plates move towards each other.
+  * **Transform Boundary**: A plate boundary where two plates slide past each other.
 
-----
-
-Fill in the Blanks
-----------------------------------------
 
 .. cloze::
 
-   1. Current only flows in a @@closed@@ circuit with an unbroken @@path@@.
-   2. A @@conductor@@ is a material that allows electric @@current@@ to flow through it easily.
-   3. A power supply, such as a @@battery@@, provides the voltage that pushes current around a circuit.
-   4. Voltage is measured in @@volts@@ using a device called a @@voltmeter@@.
-   5. @@Resistance@@ @@opposes@@ the flow of current, reducing it.
+    1. At a @@divergent@@ boundary, plates move apart and new crust forms.
+    2. At a @@convergent@@ boundary, plates move towards each other.
+    3. At a @@transform@@ boundary, plates slide past each other.
+    4. Plates move only a few @@centimetres@@ each year.
 
 ----
 
-Matching Activity
-----------------------------------------
+Features at Boundaries
+===================================================
+
+* Rising magma forms new crust at divergent boundaries.
+* A rift valley forms where plates pull apart on land.
+* Dense oceanic crust sinks beneath another plate by subduction.
+* Colliding continental plates fold upwards to form mountains such as the Himalayas.
+
+* **Key Terms:**
+
+  * **Magma**: Molten rock found below Earth's crust.
+  * **Rift Valley**: A valley formed where plates move apart at a divergent boundary.
+  * **Subduction**: The process in which one tectonic plate sinks beneath another into the mantle.
+  * **Ocean Trench**: A deep valley in the ocean floor formed where one plate sinks beneath another.
+
 
 .. cloze::
 
-   1. @@Voltmeter@@: A device connected in parallel to measure voltage in Volts.
-   2. @@Ammeter@@: A device connected in series to measure current in Amps.
-   3. @@Resistor@@: A component used to reduce current.
-   4. @@Load@@: A component that transforms electrical energy into light, heat, movement, or sound.
-   5. @@Open Switch@@: Breaks the circuit loop and causes electricity to stop flowing.
-   6. @@Multimeter@@: A tool that can measure voltage, current, and resistance.
+    1. Dense oceanic crust sinks beneath another plate by @@subduction@@.
+    2. Colliding continental plates fold upwards to form @@mountains@@ such as the Himalayas.
+    3. Rising @@magma@@ forms new crust at divergent boundaries.
+    4. A @@rift valley@@ forms where plates pull apart on land.
 
+----
+
+What Moves the Plates?
+===================================================
+
+* Ridge push is gravity making plates slide away from raised ridges.
+* Slab pull is the weight of a sinking plate pulling the rest behind it.
+* Convection currents move hot material up and cool material down in the mantle.
+
+* **Key Terms:**
+
+  * **Ridge Push**: Gravity causing a plate to slide away from a raised mid-ocean ridge.
+  * **Slab Pull**: The weight of a sinking plate pulling the rest of the plate behind it.
+  * **Convection Currents**: Movement where warmer, less dense material rises and cooler, denser material sinks.
+
+
+.. cloze::
+
+    1. @@Convection@@ currents move hot material up and cool material down in the mantle.
+    2. Ridge @@push@@ is gravity making plates slide away from raised ridges.
+    3. Slab @@pull@@ is the weight of a sinking plate pulling the rest behind it.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Plate boundary@@: The place where two tectonic plates meet.
+    2. @@Divergent boundary@@: A plate boundary where two plates move apart.
+    3. @@Convergent boundary@@: A plate boundary where two plates move towards each other.
+    4. @@Transform boundary@@: A plate boundary where two plates slide past each other.
+    5. @@Magma@@: Molten rock found below Earth's crust.
+    6. @@Rift valley@@: A valley formed where plates move apart at a divergent boundary.
+
+.. cloze::
+
+    1. @@Subduction@@: The process in which one tectonic plate sinks beneath another into the mantle.
+    2. @@Ocean trench@@: A deep valley in the ocean floor formed where one plate sinks beneath another.
+    3. @@Ridge push@@: Gravity causing a plate to slide away from a raised mid-ocean ridge.
+    4. @@Slab pull@@: The weight of a sinking plate pulling the rest of the plate behind it.
+    5. @@Convection currents@@: Movement where warmer, less dense material rises and cooler, denser material sinks.
 

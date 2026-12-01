@@ -1,76 +1,96 @@
-============================================
-6D: Everyday Energy Efficiency
-============================================
+===================================
+6D Everyday Efficiency
+===================================
 
-Summary of Key Concepts 1
-----------------------------------------
+Calculating Efficiency
+===================================================
 
-* Energy Rating Labels use stars to show how energy efficient an appliance is compared to other models; more stars means more efficient.
-* Yearly electricity use is measured in kilowatt-hours (kWh).
-* Power is the rate at which an electrical device transforms energy, measured in watts (1 watt = 1 joule per second).
-* Running cost = energy used (kWh) × price per kWh; for example, 2 kWh × 30c = 60c.
-
-* **Key Terms:**
-
-  * **Energy Rating Label**: A star label comparing appliance efficiency.
-  * **Kilowatt-hour (kWh)**: The unit for measuring household electricity use.
-  * **Power**: The rate a device transforms energy, measured in watts.
-  * **Running Cost**: Money spent operating an appliance over time.
-
-----
-
-Fill-in-the-Blanks 1
-----------------------------------------
-
-.. cloze::
-
-   1. Energy Rating Labels show how @@energy efficient@@ an appliance is, while electricity use is measured in @@kilowatt-hours@@.
-   2. @@Power@@ is the rate at which a device transforms energy, measured in @@watts@@.
-   3. Running costs of appliances can be calculated by multiplying @@energy@@ used by the @@price@@ per kWh.
-
-----
-
-Summary of Key Concepts 2
-----------------------------------------
-
-* Modern appliances use efficient technology, such as LED lighting, and better insulation to reduce wasted energy.
-* Passive solar building design uses sunlight and natural air movement to warm and cool homes, with features such as north-facing windows and wide eaves.
-* Thermal mass materials like concrete and mudbrick absorb heat during the day and release it slowly.
-* Conducting a household energy audit helps identify areas where energy waste can be reduced.
+* Efficiency is how much input energy becomes useful output energy.
+* Efficiency (%) = useful energy output ÷ total energy output × 100.
+* More stars on an energy rating label means a more efficient appliance.
 
 * **Key Terms:**
 
-  * **Insulation**: Material that traps air to reduce heat flow.
-  * **Passive Solar Design**: Using sunlight and airflow to heat and cool homes.
-  * **Thermal Mass**: Materials that absorb heat and release it slowly.
-  * **Energy Audit**: An inspection of a home's energy use.
+  * **Efficiency**: How much of the input energy is transferred into useful output energy.
+  * **Energy Star Rating**: A label of 1 to 6 stars that compares the efficiency of similar appliances.
+  * **Energy Consumption**: An estimate of how much energy an appliance uses per year, in kilowatt hours.
 
-----
-
-Fill-in-the-Blanks 2
-----------------------------------------
 
 .. cloze::
 
-   1. @@Insulation@@ reduces heat flow into or out of appliances.
-   2. @@Passive solar@@ design uses natural sunlight for temperature control.
-   3. @@Thermal mass@@ materials absorb heat and release it slowly.
-   4. Running an @@energy audit@@ helps reduce household energy waste.
+    1. More stars on an energy rating label means a more @@efficient@@ appliance.
+    2. Efficiency (%) = useful energy output ÷ total energy output × @@100@@.
+    3. @@Efficiency@@ is how much input energy becomes useful output energy.
+
+----
+
+Power and Running Costs
+===================================================
+
+* Power is the rate of energy transformation, measured in watts.
+* Energy used (kWh) = power (kW) × time (h).
+* Running cost = energy used × unit cost.
+* In Australia, most electricity comes from coal.
+
+* **Key Terms:**
+
+  * **Power**: The rate of energy transformation, measured in watts.
+  * **Watt**: The unit of power (W).
+  * **Kilowatt**: A unit of power equal to 1000 watts.
+  * **Kilowatt Hour**: A unit of energy, equal to 3.6 megajoules.
+  * **Running Cost**: The cost of using an appliance, found by multiplying energy used by the unit cost.
+
+
+.. cloze::
+
+    1. Running cost = energy used × @@unit@@ cost.
+    2. Power is the rate of energy transformation, measured in @@watts@@.
+    3. Energy used (kWh) = power (kW) × @@time@@ (h).
+    4. In Australia, most electricity comes from @@coal@@.
+
+----
+
+Passive Solar Homes
+===================================================
+
+* Passive solar homes use sunlight and materials to reduce energy needs.
+* In Australia, living areas should face north to get winter sun.
+* Materials with high thermal mass absorb, store and release heat.
+* Insulation reduces heat transfer into or out of a building.
+
+* **Key Terms:**
+
+  * **Passive Solar Home**: A home designed to use its site, sunlight and materials to reduce energy needs.
+  * **Thermal Mass**: Materials such as concrete and mudbrick that absorb, store and release heat.
+  * **Insulation**: Material that reduces heat transfer into or out of a building or appliance.
+
+
+.. cloze::
+
+    1. Passive solar homes use sunlight and @@materials@@ to reduce energy needs.
+    2. In Australia, living areas should face @@north@@ to get winter sun.
+    3. Materials with high @@thermal mass@@ absorb, store and release heat.
+    4. @@Insulation@@ reduces heat transfer into or out of a building.
 
 ----
 
 Matching Exercise
-----------------------------------------
+=================
 
 .. cloze::
 
-   1. @@Energy Audit@@: An inspection of a home's energy use to find ways to reduce waste.
-   2. @@Thermal Mass@@: Materials like concrete or brick that absorb, store, and release heat energy slowly.
-   3. @@Passive Solar Design@@: Building design using natural climate and sunlight to heat and cool without power.
-   4. @@Insulation@@: Material used to trap air and reduce unwanted heat loss or gain.
-   5. @@Running Cost@@: The total amount of money spent to operate an electrical appliance over time.
-   6. @@Power@@: The rate at which energy is transformed or used by a device, measured in watts.
-   7. @@Kilowatt-hour (kWh)@@: The unit of energy used to measure home electricity use over time.
-   8. @@Energy Rating Label@@: A star label showing how efficient an appliance is compared to similar models.
+    1. @@Efficiency@@: How much of the input energy is transferred into useful output energy.
+    2. @@Energy star rating@@: A label of 1 to 6 stars that compares the efficiency of similar appliances.
+    3. @@Energy consumption@@: An estimate of how much energy an appliance uses per year, in kilowatt hours.
+    4. @@Power@@: The rate of energy transformation, measured in watts.
+    5. @@Watt@@: The unit of power (W).
+    6. @@Kilowatt@@: A unit of power equal to 1000 watts.
 
+.. cloze::
+
+    1. @@Kilowatt hour@@: A unit of energy, equal to 3.6 megajoules.
+    2. @@Running cost@@: The cost of using an appliance, found by multiplying energy used by the unit cost.
+    3. @@Passive solar home@@: A home designed to use its site, sunlight and materials to reduce energy needs.
+    4. @@Thermal mass@@: Materials such as concrete and mudbrick that absorb, store and release heat.
+    5. @@Insulation@@: Material that reduces heat transfer into or out of a building or appliance.
 

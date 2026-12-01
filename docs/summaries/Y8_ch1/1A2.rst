@@ -1,0 +1,64 @@
+===================================
+1A.2 Formulating Hypotheses
+===================================
+
+Predictions and Hypotheses
+===================================================
+
+* A prediction is what you think will happen, based on knowledge or evidence rather than a guess.
+* A hypothesis is a testable statement about how the independent variable will affect the dependent variable.
+* Hypotheses are often written as 'If [IV], then [DV] because [reasoning].'
+* To write a hypothesis, first identify what is being measured (the DV), then what is being changed (the IV).
+
+* **Key Terms:**
+
+  * **Prediction**: What you think will happen in an investigation, based on knowledge or evidence rather than a guess.
+  * **Hypothesis**: A testable statement that predicts how the independent variable will affect the dependent variable.
+  * **Reasoning**: The scientific explanation for why a prediction or hypothesis is expected to be true.
+
+
+.. cloze::
+
+    1. To write a hypothesis, first identify what is being @@measured@@ (the DV), then what is being changed (the IV).
+    2. A @@hypothesis@@ is a testable statement about how the independent variable will affect the dependent variable.
+    3. A prediction is what you think will happen, based on @@knowledge@@ or evidence rather than a guess.
+    4. Hypotheses are often written as 'If [IV], then [@@DV@@] because [reasoning].'
+
+----
+
+Testing a Hypothesis
+===================================================
+
+* A hypothesis is never right or wrong; evidence either supports or refutes it.
+* A refuted hypothesis does not mean the investigation has failed.
+* Data is analysed to look for a trend between the variables.
+* A refuted hypothesis can lead to a new question and a new investigation.
+
+* **Key Terms:**
+
+  * **Supported**: Describes a hypothesis when the evidence agrees with the prediction.
+  * **Refuted**: Describes a hypothesis when the evidence does not agree with the prediction.
+  * **Trend**: The overall direction of a pattern in data.
+
+
+.. cloze::
+
+    1. A refuted hypothesis can lead to a new @@question@@ and a new investigation.
+    2. A refuted hypothesis does not mean the investigation has @@failed@@.
+    3. Data is analysed to look for a @@trend@@ between the variables.
+    4. A hypothesis is never right or wrong; evidence either @@supports@@ or refutes it.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Prediction@@: What you think will happen in an investigation, based on knowledge or evidence rather than a guess.
+    2. @@Hypothesis@@: A testable statement that predicts how the independent variable will affect the dependent variable.
+    3. @@Supported@@: Describes a hypothesis when the evidence agrees with the prediction.
+    4. @@Refuted@@: Describes a hypothesis when the evidence does not agree with the prediction.
+    5. @@Reasoning@@: The scientific explanation for why a prediction or hypothesis is expected to be true.
+    6. @@Trend@@: The overall direction of a pattern in data.
+

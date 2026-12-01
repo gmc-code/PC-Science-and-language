@@ -1,0 +1,77 @@
+===================================
+5C Types of Chemical Reactions
+===================================
+
+Chemical Properties
+===================================================
+
+* Chemical properties are observed during a chemical reaction.
+* Flammability is how easily a substance catches fire.
+* Reactivity is how easily a substance takes part in a reaction.
+* Toxicity is how harmful a substance is to living things.
+
+* **Key Terms:**
+
+  * **Chemical Properties**: Characteristics that can be observed during a chemical reaction.
+  * **Flammability**: The ability of a substance to catch fire.
+  * **Toxicity**: How damaging a substance is to living things or the environment.
+  * **Reactivity**: How easily a substance takes part in a chemical reaction.
+
+
+.. cloze::
+
+    1. Chemical properties are observed during a chemical @@reaction@@.
+    2. @@Toxicity@@ is how harmful a substance is to living things.
+    3. @@Flammability@@ is how easily a substance catches fire.
+    4. @@Reactivity@@ is how easily a substance takes part in a reaction.
+
+----
+
+Types of Reactions
+===================================================
+
+* In decomposition, one reactant breaks down into two or more products.
+* In a combination reaction, two or more reactants form one product.
+* Combustion is a fast reaction between a fuel and oxygen.
+* Corrosion is a slow reaction of a metal with oxygen and water.
+* In a precipitation reaction, two solutions form an insoluble solid.
+
+* **Key Terms:**
+
+  * **Decomposition**: A reaction where one reactant breaks down into two or more products.
+  * **Combination**: A reaction where two or more reactants form a single product, also called synthesis.
+  * **Combustion**: A fast reaction where a fuel reacts with oxygen to release heat and light.
+  * **Corrosion**: A slow reaction where a metal reacts with oxygen and water.
+  * **Precipitation Reaction**: A reaction where two solutions form an insoluble solid.
+  * **Chemical Equation**: A way of showing the reactants and products of a reaction using words or symbols.
+
+
+.. cloze::
+
+    1. @@Corrosion@@ is a slow reaction of a metal with oxygen and water.
+    2. In a @@precipitation@@ reaction, two solutions form an insoluble solid.
+    3. @@Combustion@@ is a fast reaction between a fuel and oxygen.
+    4. In @@decomposition@@, one reactant breaks down into two or more products.
+    5. In a @@combination@@ reaction, two or more reactants form one product.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Chemical properties@@: Characteristics that can be observed during a chemical reaction.
+    2. @@Flammability@@: The ability of a substance to catch fire.
+    3. @@Toxicity@@: How damaging a substance is to living things or the environment.
+    4. @@Reactivity@@: How easily a substance takes part in a chemical reaction.
+    5. @@Decomposition@@: A reaction where one reactant breaks down into two or more products.
+
+.. cloze::
+
+    1. @@Combination@@: A reaction where two or more reactants form a single product, also called synthesis.
+    2. @@Combustion@@: A fast reaction where a fuel reacts with oxygen to release heat and light.
+    3. @@Corrosion@@: A slow reaction where a metal reacts with oxygen and water.
+    4. @@Precipitation reaction@@: A reaction where two solutions form an insoluble solid.
+    5. @@Chemical equation@@: A way of showing the reactants and products of a reaction using words or symbols.
+

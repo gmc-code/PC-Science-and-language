@@ -1,0 +1,96 @@
+===================================
+9B Series and Parallel Circuits
+===================================
+
+Series Circuits
+===================================================
+
+* A series circuit has only one pathway for current.
+* The current is the same through every component.
+* The battery's voltage is shared between the loads, so bulbs are dimmer.
+* If one bulb is removed, the whole circuit stops working.
+
+* **Key Terms:**
+
+  * **Series Circuit**: A circuit with a single pathway through which all of the current flows.
+  * **Voltage Drop**: The decrease in voltage as components transform electrical energy into other forms.
+  * **Electric Potential Energy**: The energy carried by charges in a circuit.
+
+
+.. cloze::
+
+    1. A @@series@@ circuit has only one pathway for current.
+    2. The current is the @@same@@ through every component.
+    3. The battery's voltage is @@shared@@ between the loads, so bulbs are dimmer.
+    4. If one bulb is removed, the @@whole@@ circuit stops working.
+
+----
+
+Parallel Circuits
+===================================================
+
+* A parallel circuit has more than one pathway for current.
+* Current splits at a junction between the branches.
+* Each branch receives the full battery voltage.
+* Houses are wired in parallel so each appliance works independently.
+
+* **Key Terms:**
+
+  * **Parallel Circuit**: A circuit that branches, forming multiple paths for current to flow.
+  * **Junction**: A point in a circuit where the current splits between branches or joins again.
+  * **Branch**: One of the separate pathways in a parallel circuit.
+
+
+.. cloze::
+
+    1. Each branch receives the @@full@@ battery voltage.
+    2. A @@parallel@@ circuit has more than one pathway for current.
+    3. Current splits at a @@junction@@ between the branches.
+    4. Houses are wired in parallel so each appliance works @@independently@@.
+
+----
+
+Electrical Safety
+===================================================
+
+* Circuit breakers and fuses cut the power if too much current flows.
+* The severity of an electric shock depends on the current and time.
+* Switch off the power before helping someone touching a live source.
+* Use an insulator such as rubber to move someone away from a live wire.
+
+* **Key Terms:**
+
+  * **Circuit Breaker**: A safety device that switches off the power if too much current flows.
+  * **Fuse**: A safety device with a wire that melts to break the circuit if too much current flows.
+  * **Electric Shock**: Harm caused when an electric current passes through the body.
+  * **Insulator**: A material such as rubber that does not let current flow easily.
+
+
+.. cloze::
+
+    1. The severity of an electric @@shock@@ depends on the current and time.
+    2. Switch off the @@power@@ before helping someone touching a live source.
+    3. Use an @@insulator@@ such as rubber to move someone away from a live wire.
+    4. Circuit breakers and @@fuses@@ cut the power if too much current flows.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Series circuit@@: A circuit with a single pathway through which all of the current flows.
+    2. @@Parallel circuit@@: A circuit that branches, forming multiple paths for current to flow.
+    3. @@Junction@@: A point in a circuit where the current splits between branches or joins again.
+    4. @@Branch@@: One of the separate pathways in a parallel circuit.
+    5. @@Voltage drop@@: The decrease in voltage as components transform electrical energy into other forms.
+
+.. cloze::
+
+    1. @@Electric potential energy@@: The energy carried by charges in a circuit.
+    2. @@Circuit breaker@@: A safety device that switches off the power if too much current flows.
+    3. @@Fuse@@: A safety device with a wire that melts to break the circuit if too much current flows.
+    4. @@Electric shock@@: Harm caused when an electric current passes through the body.
+    5. @@Insulator@@: A material such as rubber that does not let current flow easily.
+

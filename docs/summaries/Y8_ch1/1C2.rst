@@ -1,0 +1,68 @@
+===================================
+1C.2 Data Patterns
+===================================
+
+Patterns and Trends
+===================================================
+
+* A pattern shows how one variable changes with another.
+* The overall direction of a pattern is called a trend.
+* A result that does not fit the pattern is called an anomaly.
+* A line of best fit is drawn through data points to show the trend.
+
+* **Key Terms:**
+
+  * **Pattern**: A relationship in data that shows how one variable changes with another.
+  * **Anomaly**: A result that does not follow the overall pattern or expected trend.
+  * **Line Of Best Fit**: A line drawn through data points to show the trend.
+
+
+.. cloze::
+
+    1. The overall direction of a pattern is called a @@trend@@.
+    2. A @@line of best fit@@ is drawn through data points to show the trend.
+    3. A @@pattern@@ shows how one variable changes with another.
+    4. A result that does not fit the pattern is called an @@anomaly@@.
+
+----
+
+Predicting and Graphing
+===================================================
+
+* Interpolation estimates values within the range of the data.
+* Extrapolation estimates values beyond the range of the data.
+* Interpolation is usually more accurate than extrapolation.
+* TULIP reminds us to include a title, units, labelled axes, intervals and accurate plotting.
+
+* **Key Terms:**
+
+  * **Interpolation**: Estimating a missing value within the range of the collected data.
+  * **Extrapolation**: Estimating a value beyond the range of the collected data.
+  * **Convention**: An agreed way of presenting scientific information so it can be understood consistently.
+  * **Scale**: The values used on the axes of a graph.
+  * **Interval**: The evenly spaced gap between values on a graph axis.
+
+
+.. cloze::
+
+    1. @@Interpolation@@ estimates values within the range of the data.
+    2. Interpolation is usually more @@accurate@@ than extrapolation.
+    3. @@Extrapolation@@ estimates values beyond the range of the data.
+    4. TULIP reminds us to include a title, @@units@@, labelled axes, intervals and accurate plotting.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Pattern@@: A relationship in data that shows how one variable changes with another.
+    2. @@Anomaly@@: A result that does not follow the overall pattern or expected trend.
+    3. @@Line of best fit@@: A line drawn through data points to show the trend.
+    4. @@Interpolation@@: Estimating a missing value within the range of the collected data.
+    5. @@Extrapolation@@: Estimating a value beyond the range of the collected data.
+    6. @@Convention@@: An agreed way of presenting scientific information so it can be understood consistently.
+    7. @@Scale@@: The values used on the axes of a graph.
+    8. @@Interval@@: The evenly spaced gap between values on a graph axis.
+

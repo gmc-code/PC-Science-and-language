@@ -1,0 +1,77 @@
+===================================
+1B.1 Ethics and Safety
+===================================
+
+Safety in the Laboratory
+===================================================
+
+* Every investigation should begin with a risk assessment that identifies hazards and ways to reduce risk.
+* A hazard is anything that could cause harm, while risk is the chance that it will.
+* Protective clothing such as a lab coat, gloves and safety glasses reduces risk.
+* Hazard symbols on labels warn of dangers such as flammable or corrosive substances.
+* A Bunsen burner should be left on the yellow safety flame when it is not heating anything.
+
+* **Key Terms:**
+
+  * **Hazard**: Anything that could cause harm, such as broken glass, chemicals or heat.
+  * **Risk**: The chance that a hazard will actually cause harm.
+  * **Risk Assessment**: A plan that identifies possible hazards and lists steps to reduce the risks.
+  * **Hazard Symbol**: A picture on a label that warns of a danger such as a flammable or corrosive substance.
+  * **Protective Clothing**: Safety gear such as a lab coat, gloves and safety glasses that reduces the risk of harm.
+  * **Bunsen Burner**: A gas burner used for heating in a school science laboratory.
+  * **Safety Flame**: The yellow, easily seen flame a Bunsen burner makes when the airhole is closed.
+
+
+.. cloze::
+
+    1. A Bunsen burner should be left on the yellow @@safety flame@@ when it is not heating anything.
+    2. @@Protective clothing@@ such as a lab coat, gloves and safety glasses reduces risk.
+    3. Every investigation should begin with a @@risk assessment@@ that identifies hazards and ways to reduce risk.
+    4. A @@hazard@@ is anything that could cause harm, while risk is the chance that it will.
+    5. Hazard @@symbols@@ on labels warn of dangers such as flammable or corrosive substances.
+
+----
+
+Ethics in Science
+===================================================
+
+* Ethics are principles of right and wrong that guide how people behave.
+* Three ethical principles are fairness, doing good and not harming.
+* Dissection means 'to cut apart' and is used to study the internal structure of organisms.
+* Biological material for dissection should be ethically sourced from humane suppliers.
+
+* **Key Terms:**
+
+  * **Ethics**: Principles of right and wrong that guide how people behave.
+  * **Dissection**: Cutting apart a dead organism to study its internal structure.
+  * **Ethically Sourced**: Obtained from humane suppliers in a way that does not cause unnecessary harm.
+
+
+.. cloze::
+
+    1. Dissection means 'to cut @@apart@@' and is used to study the internal structure of organisms.
+    2. Three ethical principles are fairness, doing good and not @@harming@@.
+    3. @@Ethics@@ are principles of right and wrong that guide how people behave.
+    4. Biological material for dissection should be @@ethically@@ sourced from humane suppliers.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Hazard@@: Anything that could cause harm, such as broken glass, chemicals or heat.
+    2. @@Risk@@: The chance that a hazard will actually cause harm.
+    3. @@Risk assessment@@: A plan that identifies possible hazards and lists steps to reduce the risks.
+    4. @@Hazard symbol@@: A picture on a label that warns of a danger such as a flammable or corrosive substance.
+    5. @@Protective clothing@@: Safety gear such as a lab coat, gloves and safety glasses that reduces the risk of harm.
+
+.. cloze::
+
+    1. @@Ethics@@: Principles of right and wrong that guide how people behave.
+    2. @@Bunsen burner@@: A gas burner used for heating in a school science laboratory.
+    3. @@Safety flame@@: The yellow, easily seen flame a Bunsen burner makes when the airhole is closed.
+    4. @@Dissection@@: Cutting apart a dead organism to study its internal structure.
+    5. @@Ethically sourced@@: Obtained from humane suppliers in a way that does not cause unnecessary harm.
+

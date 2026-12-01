@@ -1,8 +1,9 @@
-===================================
-7A Electric Circuits Jumblewords
-===================================
+===============================================
+7A Evidence for plate tectonics Jumblewords
+===============================================
 
-Summary of Key Concepts 1
+
+Key Words 1
 =========================
 
 .. wordjumble::
@@ -14,12 +15,11 @@ Summary of Key Concepts 1
     :fit:
     :uppercase:
 
-    series parallel pathway branches
+    wegener tharp mesosaurus glaciers
 
 ----
 
-
-Summary of Key Concepts 2
+Key Words 2
 =========================
 
 .. wordjumble::
@@ -31,12 +31,12 @@ Summary of Key Concepts 2
     :fit:
     :uppercase:
 
-    current voltage switch battery
+    mantle plate tectonics lithosphere
 
 ----
 
-Summary of Key Concepts 3
-==============================
+Key Words 3
+=========================
 
 .. wordjumble::
     :keep-first:
@@ -47,4 +47,52 @@ Summary of Key Concepts 3
     :fit:
     :uppercase:
 
-    independently breaker appliances circuit
+    asthenosphere tectonic plates continental
+
+----
+
+Key Words 4
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    drift pangaea geological fossils
+
+----
+
+Key Words 5
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    ocean ridge seafloor spreading
+
+----
+
+Key Words 6
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    magnetic striping crust oceanic

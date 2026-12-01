@@ -1,0 +1,73 @@
+===================================
+5B Chemical Change
+===================================
+
+What is a Chemical Change?
+===================================================
+
+* A chemical change forms a new substance.
+* In a chemical reaction, reactants change into products.
+* Bonds between atoms are broken and new bonds are formed.
+* Atoms are rearranged, not created or destroyed.
+
+* **Key Terms:**
+
+  * **Chemical Change**: A change where bonds between atoms are broken and formed to make a new substance.
+  * **Chemical Reaction**: A process in which atoms are rearranged to form one or more new substances.
+  * **Reactant**: A starting substance in a chemical reaction.
+  * **Product**: A new substance formed by a chemical reaction.
+
+
+.. cloze::
+
+    1. A chemical change forms a @@new@@ substance.
+    2. Bonds between atoms are @@broken@@ and new bonds are formed.
+    3. Atoms are rearranged, not created or @@destroyed@@.
+    4. In a chemical reaction, @@reactants@@ change into products.
+
+----
+
+Signs of Chemical Change
+===================================================
+
+* COBALT helps us remember the six signs of chemical change.
+* The signs are colour change, odour, bubbles, appearance of a solid, light or sound, and temperature change.
+* A solid formed from two solutions is called a precipitate.
+* Hydrogen gives a squeaky pop and oxygen relights a glowing splint.
+
+* **Key Terms:**
+
+  * **COBALT**: A mnemonic for the six signs of chemical change.
+  * **Precipitate**: A solid that forms when two solutions react.
+  * **Squeaky Pop Test**: The test for hydrogen gas, which pops when a flame is applied.
+  * **Glowing Splint Test**: The test for oxygen gas, which makes a glowing splint reignite.
+  * **Indicator**: A substance or sign that shows the presence or level of another substance.
+
+
+.. cloze::
+
+    1. COBALT helps us remember the six @@signs@@ of chemical change.
+    2. A solid formed from two solutions is called a @@precipitate@@.
+    3. Hydrogen gives a squeaky @@pop@@ and oxygen relights a glowing splint.
+    4. The signs are colour change, @@odour@@, bubbles, appearance of a solid, light or sound, and temperature change.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Chemical change@@: A change where bonds between atoms are broken and formed to make a new substance.
+    2. @@Chemical reaction@@: A process in which atoms are rearranged to form one or more new substances.
+    3. @@Reactant@@: A starting substance in a chemical reaction.
+    4. @@Product@@: A new substance formed by a chemical reaction.
+    5. @@COBALT@@: A mnemonic for the six signs of chemical change.
+
+.. cloze::
+
+    1. @@Precipitate@@: A solid that forms when two solutions react.
+    2. @@Squeaky pop test@@: The test for hydrogen gas, which pops when a flame is applied.
+    3. @@Glowing splint test@@: The test for oxygen gas, which makes a glowing splint reignite.
+    4. @@Indicator@@: A substance or sign that shows the presence or level of another substance.
+

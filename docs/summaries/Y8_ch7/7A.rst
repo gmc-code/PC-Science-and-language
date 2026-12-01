@@ -1,52 +1,102 @@
-====================================
-7A: Electric Circuits
-====================================
+===================================
+7A Evidence for Plate Tectonics
+===================================
 
-Summary of Key Concepts
-----------------------------------------
+Earth's Layers and Plates
+===================================================
 
-* A series circuit has a single pathway for electric current to flow through all components.
-* A parallel circuit branches into multiple pathways so each component has its own branch.
-* Turning off a switch in a series circuit stops current flowing to all light bulbs.
-* In a parallel circuit, turning off one branch lets current keep flowing through the other branches.
-* The current is the same everywhere in a series circuit, but the total voltage is shared between components.
-* In a parallel circuit, the voltage drop across each branch is equal to the voltage supplied by the battery.
-* Modern houses use parallel circuits so that household appliances can operate independently of each other.
-* Circuit breakers automatically shut off power during a short circuit or overload to prevent overheating and fires.
-* Safety switches (RCDs) cut power in a fraction of a second to protect people from electric shock.
+* The lithosphere is Earth's solid crust and upper mantle.
+* The lithosphere is broken into large tectonic plates.
+* Plates move slowly across the semi-solid asthenosphere.
+* Oceanic crust is thinner and denser than continental crust.
 
 * **Key Terms:**
 
-  * **Series Circuit**: A circuit with one continuous pathway.
-  * **Parallel Circuit**: A circuit that splits into separate branches.
-  * **Circuit Breaker**: A device that cuts power to prevent fires.
-  * **Safety Switch (RCD)**: A device that cuts power to prevent electric shock.
+  * **Plate Tectonics**: The theory that Earth's lithosphere is broken into large plates that move slowly.
+  * **Lithosphere**: Earth's solid crust and upper mantle.
+  * **Asthenosphere**: The hotter, semi-solid layer below the lithosphere that can flow like molten plastic.
+  * **Tectonic Plates**: Large pieces of the lithosphere that move slowly across the asthenosphere.
+  * **Continental Crust**: The thick layer of rock that forms continents and shallow seabeds.
+  * **Oceanic Crust**: The thin layer of rock that forms the ocean floor.
 
-----
-
-Fill in the Blanks
-----------------------------------------
 
 .. cloze::
 
-    1. A @@series@@ circuit has a single @@pathway@@ for electric current to flow through all components.
-    2. A @@parallel@@ circuit branches into multiple @@pathways@@ so each component has its own branch.
-    3. Turning off a @@switch@@ in a series circuit stops @@current@@ flowing to all light bulbs.
-    4. Modern houses use parallel circuits so that household appliances can operate @@independently@@ of each other.
-    5. @@Circuit breakers@@ automatically shut off electrical power during a @@short circuit@@ to prevent fires.
+    1. Plates move slowly across the semi-solid @@asthenosphere@@.
+    2. The @@lithosphere@@ is Earth's solid crust and upper mantle.
+    3. The lithosphere is broken into large @@tectonic plates@@.
+    4. Oceanic crust is thinner and denser than @@continental@@ crust.
 
+----
+
+Continental Drift
+===================================================
+
+* Alfred Wegener proposed that the continents were once joined as Pangaea.
+* The coastlines of South America and Africa fit together like a jigsaw.
+* Matching fossils, such as Mesosaurus, are found on separate continents.
+* Wegener could not explain what made the continents move.
+
+* **Key Terms:**
+
+  * **Continental Drift**: Wegener's idea that the continents were once joined and slowly drifted apart.
+  * **Pangaea**: The supercontinent made of all of today's continents joined together.
+  * **Geological Fit**: When continents fit together and their coastlines, rocks and mountain ranges match up.
+  * **Fossils**: Preserved traces or remains of ancient organisms.
+
+
+.. cloze::
+
+    1. The coastlines of South America and Africa fit together like a @@jigsaw@@.
+    2. Alfred Wegener proposed that the continents were once joined as @@Pangaea@@.
+    3. Matching @@fossils@@, such as Mesosaurus, are found on separate continents.
+    4. Wegener could not explain what made the continents @@move@@.
+
+----
+
+Seafloor Spreading
+===================================================
+
+* Marie Tharp mapped the ocean floor and revealed mid-ocean ridges.
+* New oceanic crust forms at mid-ocean ridges as magma cools.
+* The youngest crust is found closest to the ridges.
+* Magnetic striping is symmetrical on both sides of the ridges.
+
+* **Key Terms:**
+
+  * **Mid-ocean Ridge**: An underwater mountain range where new oceanic crust forms.
+  * **Seafloor Spreading**: The process where magma rises at mid-ocean ridges and cools to form new crust.
+  * **Magnetic Striping**: Symmetrical bands of magnetic rock on either side of mid-ocean ridges.
+
+
+.. cloze::
+
+    1. New oceanic crust forms at @@mid-ocean ridges@@ as magma cools.
+    2. The youngest crust is found @@closest@@ to the ridges.
+    3. Marie @@Tharp@@ mapped the ocean floor and revealed mid-ocean ridges.
+    4. Magnetic @@striping@@ is symmetrical on both sides of the ridges.
 
 ----
 
 Matching Exercise
-----------------------------------------
+=================
 
 .. cloze::
 
-    1. @@Series Circuit@@: An electrical circuit with a single continuous pathway for electricity.
-    2. @@Parallel Circuit@@: An electrical circuit that branches into multiple separate pathways.
-    3. @@Current@@: The flow of electric charge through an electric circuit.
-    4. @@Voltage@@: The electrical push or potential energy per charge provided by a battery.
-    5. @@Circuit Breaker@@: A safety device that turns off power during a short circuit.
-    6. @@Short Circuit@@: An unintended low-resistance path that causes excessive electrical current.
-    7. @@Safety Switch@@: A device that cuts power quickly to protect people from electric shock.
+    1. @@Plate tectonics@@: The theory that Earth's lithosphere is broken into large plates that move slowly.
+    2. @@Lithosphere@@: Earth's solid crust and upper mantle.
+    3. @@Asthenosphere@@: The hotter, semi-solid layer below the lithosphere that can flow like molten plastic.
+    4. @@Tectonic plates@@: Large pieces of the lithosphere that move slowly across the asthenosphere.
+    5. @@Continental drift@@: Wegener's idea that the continents were once joined and slowly drifted apart.
+    6. @@Pangaea@@: The supercontinent made of all of today's continents joined together.
+    7. @@Geological fit@@: When continents fit together and their coastlines, rocks and mountain ranges match up.
+
+.. cloze::
+
+    1. @@Fossils@@: Preserved traces or remains of ancient organisms.
+    2. @@Mid-ocean ridge@@: An underwater mountain range where new oceanic crust forms.
+    3. @@Seafloor spreading@@: The process where magma rises at mid-ocean ridges and cools to form new crust.
+    4. @@Magnetic striping@@: Symmetrical bands of magnetic rock on either side of mid-ocean ridges.
+    5. @@Continental crust@@: The thick layer of rock that forms continents and shallow seabeds.
+    6. @@Oceanic crust@@: The thin layer of rock that forms the ocean floor.
+

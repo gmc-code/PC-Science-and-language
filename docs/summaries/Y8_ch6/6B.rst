@@ -1,75 +1,68 @@
-================================================
-6B Energy Transfers & Transformations
-================================================
+=========================================
+6B Energy Transfers and Transformations
+=========================================
 
-Summary of Key Concepts 1
-----------------------------------------
+Conservation of Energy
+===================================================
 
-* The law of conservation of energy states that energy cannot be created or destroyed, only transferred or transformed.
-* During an energy transfer, energy moves from one object to another in the same form.
-* During an energy transformation, energy changes from one form to another, often inside a device.
-
-* **Key Terms:**
-
-  * **Conservation of Energy**: Energy cannot be created or destroyed.
-  * **Energy Transfer**: Energy moving between objects in the same form.
-  * **Energy Transformation**: Energy changing from one form to another.
-
-----
-
-Fill-in-the-Blanks 1
-----------------------------------------
-
-.. cloze::
-
-    1. During an energy @@transformation@@, energy @@changes@@ from one form to another, often inside a device.
-    2. The law of @@conservation@@ of energy states that energy cannot be @@created@@ or destroyed.
-    3. During an energy @@transfer@@, energy @@moves@@ from one object to another in the same form.
-
-----
-
-Summary of Key Concepts 2
-----------------------------------------
-
-* Flow diagrams use arrows to show input energy changing into output energy.
-* In a hairdryer, electrical energy is transformed into thermal, kinetic, and sound energy.
-* In a mobile phone, chemical energy from the battery is transformed into electrical energy.
-* Sankey diagrams visually show the amount of useful energy and wasted energy in a system.
-* In a Sankey diagram, the width of each arrow shows the amount of energy.
-* Total input energy entering a system is always equal to the total output energy coming out.
+* Energy cannot be created or destroyed.
+* In an energy transfer, energy moves but stays in the same form.
+* In an energy transformation, energy changes from one form to another.
+* Energy is measured in joules (J).
 
 * **Key Terms:**
 
-  * **Flow Diagram**: A diagram using arrows to show energy changes.
-  * **Sankey Diagram**: A diagram whose arrow widths show amounts of energy.
-  * **Waste Energy**: Output energy that is not useful.
+  * **Conservation Of Energy**: The law that energy cannot be created or destroyed, only transferred or transformed.
+  * **Energy Transfer**: When energy moves from one place or object to another and stays in the same form.
+  * **Energy Transformation**: When energy is changed from one form to another.
+  * **Joule**: The unit used to measure energy (J).
 
-----
-
-Fill-in-the-Blanks 2
-----------------------------------------
 
 .. cloze::
 
-    1. Total @@input@@ energy entering a system is always equal to the @@total@@ output energy coming out.
-    2. @@Flow@@ diagrams use @@arrows@@ to show input energy changing into output energy.
-    3. In a hairdryer, electrical energy is @@transformed@@ into thermal, kinetic, and sound energy.
-    4. In a mobile phone, chemical energy from the battery is @@transformed@@ into electrical energy.
-    5. @@Sankey@@ diagrams visually show the amount of useful energy and @@wasted@@ energy in a system.
+    1. In an energy @@transfer@@, energy moves but stays in the same form.
+    2. Energy is measured in @@joules@@ (J).
+    3. Energy cannot be created or @@destroyed@@.
+    4. In an energy @@transformation@@, energy changes from one form to another.
 
+----
+
+Energy Diagrams
+===================================================
+
+* A flow diagram shows the sequence of energy changes.
+* A Sankey diagram uses arrow width to show amounts of energy.
+* In a Sankey diagram, total input energy equals total output energy.
+* A hairdryer transforms electrical energy into heat, kinetic and sound energy.
+
+* **Key Terms:**
+
+  * **Flow Diagram**: A diagram used to represent the sequence of energy transfers and transformations.
+  * **Input Energy**: The energy going into an energy transfer or transformation.
+  * **Output Energy**: The energy coming out of an energy transfer or transformation.
+  * **Sankey Diagram**: A diagram that uses the width of arrows to show the amounts of energy flowing.
+
+
+.. cloze::
+
+    1. A @@flow@@ diagram shows the sequence of energy changes.
+    2. A @@Sankey@@ diagram uses arrow width to show amounts of energy.
+    3. A hairdryer transforms electrical energy into heat, kinetic and @@sound@@ energy.
+    4. In a Sankey diagram, total input energy equals total @@output@@ energy.
 
 ----
 
 Matching Exercise
-----------------------------------------
+=================
 
 .. cloze::
 
-    1. @@Energy Transfer@@: Movement of energy from one object to another in the same form.
-    2. @@Energy Transformation@@: Change of energy from one form to a different form.
-    3. @@Input Energy@@: The starting energy put into a system or object.
-    4. @@Output Energy@@: The energy coming out of a transfer or transformation process.
-    5. @@Waste Energy@@: Energy that is changed into unwanted forms, such as thermal energy or sound.
-    6. @@Sankey Diagram@@: Diagram that shows input, useful output, and wasted energy flows.
-
+    1. @@Conservation of energy@@: The law that energy cannot be created or destroyed, only transferred or transformed.
+    2. @@Energy transfer@@: When energy moves from one place or object to another and stays in the same form.
+    3. @@Energy transformation@@: When energy is changed from one form to another.
+    4. @@Flow diagram@@: A diagram used to represent the sequence of energy transfers and transformations.
+    5. @@Input energy@@: The energy going into an energy transfer or transformation.
+    6. @@Output energy@@: The energy coming out of an energy transfer or transformation.
+    7. @@Sankey diagram@@: A diagram that uses the width of arrows to show the amounts of energy flowing.
+    8. @@Joule@@: The unit used to measure energy (J).
 

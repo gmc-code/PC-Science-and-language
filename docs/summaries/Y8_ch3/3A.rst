@@ -1,0 +1,98 @@
+===================================
+3A Cells to Systems
+===================================
+
+Levels of Organisation
+===================================================
+
+* Multicellular organisms are organised into cells, tissues, organs and body systems.
+* A tissue is a group of specialised cells working together.
+* An organ is a group of different tissues working together.
+* A body system is a group of organs that carry out a major function.
+
+* **Key Terms:**
+
+  * **Unicellular Organism**: A living thing made up of one cell.
+  * **Multicellular Organism**: A living thing made up of many eukaryotic cells.
+  * **Specialised Cell**: A cell with a unique structure that enables it to perform a specific function.
+  * **Tissue**: A collection of specialised cells that work together to achieve a specific function.
+  * **Organ**: A collection of different tissues that work together to achieve a specific function.
+  * **Body System**: A group of organs that work together to carry out a major function in the body.
+
+
+.. cloze::
+
+    1. A tissue is a group of @@specialised@@ cells working together.
+    2. A @@body system@@ is a group of organs that carry out a major function.
+    3. An @@organ@@ is a group of different tissues working together.
+    4. Multicellular organisms are organised into cells, @@tissues@@, organs and body systems.
+
+----
+
+Specialised Cells and Tissues
+===================================================
+
+* Red blood cells have no nucleus so they can carry more oxygen.
+* Neurons are long nerve cells that send electrical signals.
+* The four main human tissues are epithelial, nervous, muscle and connective.
+* Muscle tissue can be skeletal, cardiac or smooth.
+
+* **Key Terms:**
+
+  * **Neuron**: A long nerve cell with many projections that sends electrical signals.
+  * **Epithelial Tissue**: Tissue that covers the outer and inner surfaces of the body to protect the cells beneath.
+  * **Nervous Tissue**: Tissue that sends messages around the body.
+  * **Muscle Tissue**: Tissue that contracts and relaxes to create movement.
+  * **Connective Tissue**: Tissue that supports other structures or transports substances.
+
+
+.. cloze::
+
+    1. Red blood cells have no @@nucleus@@ so they can carry more oxygen.
+    2. Muscle tissue can be skeletal, @@cardiac@@ or smooth.
+    3. @@Neurons@@ are long nerve cells that send electrical signals.
+    4. The four main human tissues are epithelial, nervous, muscle and @@connective@@.
+
+----
+
+Organs
+===================================================
+
+* The skin is the largest organ in the human body.
+* Non-essential organs, such as the gallbladder, can be removed without causing death.
+* A failed organ can be replaced by a transplant from a donor.
+
+* **Key Terms:**
+
+  * **Transplant**: Replacing a failed organ with a healthy organ from a donor.
+
+
+.. cloze::
+
+    1. Non-essential organs, such as the @@gallbladder@@, can be removed without causing death.
+    2. A failed organ can be replaced by a @@transplant@@ from a donor.
+    3. The @@skin@@ is the largest organ in the human body.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Unicellular organism@@: A living thing made up of one cell.
+    2. @@Multicellular organism@@: A living thing made up of many eukaryotic cells.
+    3. @@Specialised cell@@: A cell with a unique structure that enables it to perform a specific function.
+    4. @@Tissue@@: A collection of specialised cells that work together to achieve a specific function.
+    5. @@Organ@@: A collection of different tissues that work together to achieve a specific function.
+    6. @@Body system@@: A group of organs that work together to carry out a major function in the body.
+
+.. cloze::
+
+    1. @@Epithelial tissue@@: Tissue that covers the outer and inner surfaces of the body to protect the cells beneath.
+    2. @@Nervous tissue@@: Tissue that sends messages around the body.
+    3. @@Muscle tissue@@: Tissue that contracts and relaxes to create movement.
+    4. @@Connective tissue@@: Tissue that supports other structures or transports substances.
+    5. @@Neuron@@: A long nerve cell with many projections that sends electrical signals.
+    6. @@Transplant@@: Replacing a failed organ with a healthy organ from a donor.
+

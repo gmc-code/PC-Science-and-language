@@ -1,0 +1,70 @@
+===================================
+4B The Periodic Table
+===================================
+
+History of the Periodic Table
+===================================================
+
+* Dmitri Mendeleev created the first periodic table in 1869.
+* Mendeleev arranged elements by atomic weight and properties.
+* He left gaps for elements that had not yet been discovered.
+* The modern periodic table is ordered by atomic number.
+
+* **Key Terms:**
+
+  * **Mendeleev**: The scientist who organised the elements into the first periodic table in 1869.
+  * **Periodic Table**: A table of the chemical elements arranged by atomic number and properties.
+  * **Atomic Weight**: The average weight of an atom of an element.
+  * **Atomic Number**: The number assigned to each element in the modern periodic table.
+
+
+.. cloze::
+
+    1. Dmitri @@Mendeleev@@ created the first periodic table in 1869.
+    2. The modern periodic table is ordered by atomic @@number@@.
+    3. He left @@gaps@@ for elements that had not yet been discovered.
+    4. Mendeleev arranged elements by atomic @@weight@@ and properties.
+
+----
+
+Reading the Periodic Table
+===================================================
+
+* Each element has a chemical symbol of one or two letters.
+* The first letter of a symbol is always a capital.
+* Some symbols come from Latin, such as Fe from ferrum for iron.
+* Horizontal rows are called periods and vertical columns are called groups.
+* Elements in the same group react in similar ways.
+
+* **Key Terms:**
+
+  * **Chemical Symbol**: One or two letters that represent an element, such as H for hydrogen.
+  * **Relative Atomic Mass**: A simplified, averaged mass of an element's atoms shown on the periodic table.
+  * **Period**: A horizontal row of the periodic table.
+  * **Group**: A vertical column of the periodic table containing elements that react in similar ways.
+
+
+.. cloze::
+
+    1. Each element has a chemical @@symbol@@ of one or two letters.
+    2. Horizontal rows are called @@periods@@ and vertical columns are called groups.
+    3. Some symbols come from Latin, such as Fe from @@ferrum@@ for iron.
+    4. The first letter of a symbol is always a @@capital@@.
+    5. Elements in the same @@group@@ react in similar ways.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Periodic table@@: A table of the chemical elements arranged by atomic number and properties.
+    2. @@Atomic weight@@: The average weight of an atom of an element.
+    3. @@Atomic number@@: The number assigned to each element in the modern periodic table.
+    4. @@Relative atomic mass@@: A simplified, averaged mass of an element's atoms shown on the periodic table.
+    5. @@Chemical symbol@@: One or two letters that represent an element, such as H for hydrogen.
+    6. @@Period@@: A horizontal row of the periodic table.
+    7. @@Group@@: A vertical column of the periodic table containing elements that react in similar ways.
+    8. @@Mendeleev@@: The scientist who organised the elements into the first periodic table in 1869.
+

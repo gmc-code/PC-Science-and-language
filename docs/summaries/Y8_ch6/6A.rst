@@ -1,93 +1,102 @@
-================================================
+===================================
 6A Forms of Energy
-================================================
+===================================
 
-Summary of Key Concepts 1
-----------------------------------------
+Potential and Kinetic Energy
+===================================================
 
-* Energy is the ability to make changes, move objects, or do work.
-* Potential energy is stored energy that an object has due to its position or state.
+* Energy is the ability to move or change the shape of an object, or do work.
+* Potential energy is stored energy due to an object's position or state.
 * Kinetic energy is the energy of a moving object.
+* As an apple falls, gravitational potential energy is transformed into kinetic energy.
 
 * **Key Terms:**
 
-  * **Energy**: The ability to make changes or do work.
-  * **Potential Energy**: Stored energy due to position or state.
-  * **Kinetic Energy**: The energy of a moving object.
+  * **Energy**: The ability to move or cause a change in the shape of an object, or do work.
+  * **Potential Energy**: The stored energy an object has due to its position or state.
+  * **Kinetic Energy**: The energy an object has due to being in motion.
 
-----
-
-Fill-in-the-Blanks 1
-----------------------------------------
 
 .. cloze::
 
-    1. @@Kinetic@@ energy is the energy of a moving object.
-    2. Energy is the ability to make changes, move objects, or @@do work@@.
-    3. @@Potential@@ energy is stored energy that an object has due to its position or state.
+    1. @@Potential@@ energy is stored energy due to an object's position or state.
+    2. @@Kinetic@@ energy is the energy of a moving object.
+    3. Energy is the ability to move or change the shape of an object, or do @@work@@.
+    4. As an apple falls, gravitational potential energy is transformed into @@kinetic@@ energy.
 
 ----
 
+Forms of Potential Energy
+===================================================
 
-Summary of Key Concepts 2
-----------------------------------------
-
-* Thermal energy is the energy of moving particles; particles in hotter objects move faster.
-* Chemical energy is stored in the chemical bonds of food, fuel, and batteries.
-* Gravitational potential energy is stored when an object is raised high above the ground.
-* Elastic energy is stored when materials like springs or rubber bands are stretched or squeezed.
-* Sound energy is carried by vibrating particles, such as air, to reach our ears.
-* Electrical energy is carried by moving charged particles, such as electrons, and powers devices.
-* Radiant energy, such as light and infrared, travels as electromagnetic waves and can cross empty space.
-* Nuclear energy is released when the nuclei of atoms are split or combined.
-* Mechanical energy is the energy of moving parts in machines.
+* Raised objects store gravitational potential energy.
+* Food, fuel and batteries store chemical energy in their bonds.
+* Stretched or compressed objects store elastic energy.
+* Nuclear energy is released by splitting or combining atoms.
 
 * **Key Terms:**
 
-  * **Thermal Energy**: The energy of moving particles in a substance.
-  * **Chemical Energy**: Energy stored in chemical bonds.
-  * **Gravitational Energy**: Stored energy of objects raised above the ground.
-  * **Elastic Energy**: Energy stored in stretched or squeezed materials.
-  * **Radiant Energy**: Energy carried by electromagnetic waves.
-  * **Nuclear Energy**: Energy released from the nuclei of atoms.
+  * **Gravitational Potential Energy**: Stored energy an object has because it is raised above a surface.
+  * **Chemical Energy**: Energy stored in the bonds of compounds and molecules, such as food and fuel.
+  * **Elastic Energy**: Energy stored in objects that are stretched or compressed.
+  * **Nuclear Energy**: Energy stored in atoms, released by combining or splitting them.
+  * **Compressed**: Squeezed or pressed together.
 
-----
-
-Fill-in-the-Blanks 2
-----------------------------------------
 
 .. cloze::
 
-    1. @@Thermal@@ energy is the energy of moving particles, which move faster in @@hotter@@ objects.
-    2. @@Elastic@@ energy is stored when materials like springs or rubber bands are @@stretched@@ or squeezed.
-    3. @@Chemical@@ energy is stored in the chemical @@bonds@@ of food, fuel, and batteries.
-    4. Gravitational potential energy is stored when an object is @@raised@@ high above the @@ground@@.
-    5. @@Sound@@ energy is carried by @@vibrating@@ particles, such as air, to reach our ears.
+    1. Food, fuel and batteries store @@chemical@@ energy in their bonds.
+    2. Stretched or compressed objects store @@elastic@@ energy.
+    3. @@Nuclear@@ energy is released by splitting or combining atoms.
+    4. Raised objects store @@gravitational@@ potential energy.
+
+----
+
+Forms of Kinetic Energy
+===================================================
+
+* Electrical energy is carried by moving charged particles.
+* Thermal energy comes from moving particles, and heat always flows from hotter to cooler objects.
+* Sound energy is carried by vibrating particles.
+* Light energy does not need a medium to travel.
+
+* **Key Terms:**
+
+  * **Electrical Energy**: The energy carried by moving charged particles.
+  * **Thermal Energy**: A form of kinetic energy caused by moving particles within a substance.
+  * **Heat Energy**: Thermal energy being transferred from a hotter object to a cooler one.
+  * **Sound Energy**: Energy carried by sound waves created by vibrations.
+  * **Light Energy**: Energy that travels as waves or particles and does not need a medium.
+
+
+.. cloze::
+
+    1. Electrical energy is carried by moving charged @@particles@@.
+    2. Light energy does not need a @@medium@@ to travel.
+    3. Sound energy is carried by @@vibrating@@ particles.
+    4. Thermal energy comes from moving particles, and heat always flows from @@hotter@@ to cooler objects.
 
 ----
 
 Matching Exercise
-----------------------------------------
+=================
 
 .. cloze::
 
-    1. @@Elastic@@ Energy: Energy stored in stretched rubber bands or compressed springs.
-    2. @@Gravitational@@ Energy: Stored energy an object has when raised high off the ground.
-    3. @@Chemical@@ Energy: Energy stored in the bonds of food, fuel, and batteries.
-    4. @@Nuclear@@ Energy: Energy released when atomic nuclei are combined or split apart.
-    5. @@Potential@@ Energy: Stored energy an object has due to its position or state.
+    1. @@Energy@@: The ability to move or cause a change in the shape of an object, or do work.
+    2. @@Potential energy@@: The stored energy an object has due to its position or state.
+    3. @@Kinetic energy@@: The energy an object has due to being in motion.
+    4. @@Gravitational potential energy@@: Stored energy an object has because it is raised above a surface.
+    5. @@Chemical energy@@: Energy stored in the bonds of compounds and molecules, such as food and fuel.
+    6. @@Elastic energy@@: Energy stored in objects that are stretched or compressed.
+    7. @@Nuclear energy@@: Energy stored in atoms, released by combining or splitting them.
 
 .. cloze::
 
-    1. @@Thermal@@ Energy: Energy of moving particles; hotter objects have faster particles.
-    2. @@Electrical@@ Energy: Energy carried by moving charged particles powering devices.
-    3. @@Light@@ Energy: Form of energy that can travel at high speed through space without particles.
-    4. @@Sound@@ Energy: Energy carried by vibrating particles, such as air.
-    5. @@Kinetic@@ Energy: Energy of a moving object.
-    6. @@Mechanical@@ Energy: Energy of moving parts in machines or objects.
-    7. @@Radiant@@ Energy: Energy carried by electromagnetic waves, such as light and infrared.
-
-
-
-
+    1. @@Electrical energy@@: The energy carried by moving charged particles.
+    2. @@Thermal energy@@: A form of kinetic energy caused by moving particles within a substance.
+    3. @@Heat energy@@: Thermal energy being transferred from a hotter object to a cooler one.
+    4. @@Sound energy@@: Energy carried by sound waves created by vibrations.
+    5. @@Light energy@@: Energy that travels as waves or particles and does not need a medium.
+    6. @@Compressed@@: Squeezed or pressed together.
 

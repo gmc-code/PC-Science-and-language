@@ -1,0 +1,104 @@
+===================================
+2B Seeing Cells
+===================================
+
+Types of Microscopes
+===================================================
+
+* A compound light microscope uses two lenses and a light source to give a 2D image.
+* A stereoscopic microscope gives a 3D image of larger specimens such as insects.
+* An electron microscope uses beams of electrons to give highly detailed images.
+* The smallest objects visible to the naked eye are about 0.1 mm wide.
+* Cells are measured in micrometres, and 1 mm equals 1000 μm.
+
+* **Key Terms:**
+
+  * **Electron Microscope**: A microscope that uses beams of electrons to produce highly detailed images.
+  * **Micrometre**: One millionth of a metre (μm), also known as a micron.
+  * **Nanometre**: One billionth of a metre (nm).
+  * **Specimen**: A sample selected for analysis.
+
+
+.. cloze::
+
+    1. The smallest objects visible to the naked eye are about @@0.1@@ mm wide.
+    2. A @@compound light@@ microscope uses two lenses and a light source to give a 2D image.
+    3. Cells are measured in @@micrometres@@, and 1 mm equals 1000 μm.
+    4. An @@electron@@ microscope uses beams of electrons to give highly detailed images.
+    5. A stereoscopic microscope gives a @@3D@@ image of larger specimens such as insects.
+
+----
+
+Using a Light Microscope
+===================================================
+
+* You look through the ocular lens, also called the eyepiece.
+* Turning the nosepiece changes the objective lens and the magnification.
+* Always start on the lowest magnification to find the specimen.
+* Use the coarse focus knob first, then the fine focus knob to sharpen the image.
+
+* **Key Terms:**
+
+  * **Ocular Lens**: The lens you look through at the top of a microscope, also called the eyepiece.
+  * **Objective Lens**: One of the lenses near the slide that can be changed to alter the magnification.
+  * **Coarse Focus Knob**: The large knob that moves the stage quickly to bring a specimen into view.
+  * **Fine Focus Knob**: The small knob used to sharpen the image once it is in focus.
+  * **Stage**: The flat platform that supports the slide.
+
+
+.. cloze::
+
+    1. Use the @@coarse@@ focus knob first, then the fine focus knob to sharpen the image.
+    2. Turning the nosepiece changes the @@objective@@ lens and the magnification.
+    3. Always start on the @@lowest@@ magnification to find the specimen.
+    4. You look through the @@ocular@@ lens, also called the eyepiece.
+
+----
+
+Magnification and Resolution
+===================================================
+
+* As magnification increases, the field of view becomes smaller.
+* Image size equals actual size multiplied by magnification.
+* Resolution is the ability to see fine detail clearly.
+* A bigger image is not always clearer.
+
+* **Key Terms:**
+
+  * **Field Of View**: The total area you can see through the ocular lens of a microscope.
+  * **Actual Size**: The size of an object without magnification.
+  * **Image Size**: The size of an object as seen through the microscope.
+  * **Resolution**: The ability to see fine detail clearly.
+
+
+.. cloze::
+
+    1. @@Resolution@@ is the ability to see fine detail clearly.
+    2. As magnification increases, the field of view becomes @@smaller@@.
+    3. Image size equals actual size multiplied by @@magnification@@.
+    4. A bigger image is not always @@clearer@@.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Specimen@@: A sample selected for analysis.
+    2. @@Micrometre@@: One millionth of a metre (μm), also known as a micron.
+    3. @@Nanometre@@: One billionth of a metre (nm).
+    4. @@Field of view@@: The total area you can see through the ocular lens of a microscope.
+    5. @@Actual size@@: The size of an object without magnification.
+    6. @@Image size@@: The size of an object as seen through the microscope.
+    7. @@Resolution@@: The ability to see fine detail clearly.
+
+.. cloze::
+
+    1. @@Ocular lens@@: The lens you look through at the top of a microscope, also called the eyepiece.
+    2. @@Objective lens@@: One of the lenses near the slide that can be changed to alter the magnification.
+    3. @@Coarse focus knob@@: The large knob that moves the stage quickly to bring a specimen into view.
+    4. @@Fine focus knob@@: The small knob used to sharpen the image once it is in focus.
+    5. @@Stage@@: The flat platform that supports the slide.
+    6. @@Electron microscope@@: A microscope that uses beams of electrons to produce highly detailed images.
+

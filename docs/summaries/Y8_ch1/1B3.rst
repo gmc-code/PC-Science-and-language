@@ -1,0 +1,73 @@
+====================================
+1B.3 Recording and Collecting Data
+====================================
+
+Accuracy and Precision
+===================================================
+
+* Accuracy is how close a measurement is to the true value.
+* Precision is how close repeated measurements are to each other.
+* Measurements can be precise but not accurate if they all have the same error.
+* Repeating trials and calculating an average improves the quality of data.
+
+* **Key Terms:**
+
+  * **Accuracy**: How close a measurement is to the true value.
+  * **Precision**: How close repeated measurements are to each other.
+  * **True Value**: The value that would be found if a measurement could be made perfectly.
+  * **Trial**: One run of an investigation, often repeated to improve reliability.
+  * **Average**: The sum of the values from each trial divided by the number of trials.
+
+
+.. cloze::
+
+    1. Measurements can be precise but not @@accurate@@ if they all have the same error.
+    2. @@Precision@@ is how close repeated measurements are to each other.
+    3. @@Accuracy@@ is how close a measurement is to the true value.
+    4. Repeating @@trials@@ and calculating an average improves the quality of data.
+
+----
+
+Using Equipment
+===================================================
+
+* A measuring cylinder is used to measure the volume of a liquid.
+* Volume is read at the bottom of the meniscus with your eye level to it.
+* Calibration checks equipment against a known value and corrects any error.
+* Digital equipment usually has a higher resolution than analogue equipment.
+
+* **Key Terms:**
+
+  * **Measuring Cylinder**: Glassware used to measure the volume of a liquid.
+  * **Meniscus**: The curved surface of a liquid in a measuring cylinder.
+  * **Calibration**: Checking equipment readings against a known value and adjusting for any error.
+  * **Resolution**: The smallest change in a quantity that a measuring instrument can show.
+
+
+.. cloze::
+
+    1. @@Calibration@@ checks equipment against a known value and corrects any error.
+    2. Volume is read at the bottom of the @@meniscus@@ with your eye level to it.
+    3. Digital equipment usually has a higher @@resolution@@ than analogue equipment.
+    4. A @@measuring cylinder@@ is used to measure the volume of a liquid.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Accuracy@@: How close a measurement is to the true value.
+    2. @@Precision@@: How close repeated measurements are to each other.
+    3. @@True value@@: The value that would be found if a measurement could be made perfectly.
+    4. @@Measuring cylinder@@: Glassware used to measure the volume of a liquid.
+    5. @@Meniscus@@: The curved surface of a liquid in a measuring cylinder.
+
+.. cloze::
+
+    1. @@Calibration@@: Checking equipment readings against a known value and adjusting for any error.
+    2. @@Resolution@@: The smallest change in a quantity that a measuring instrument can show.
+    3. @@Average@@: The sum of the values from each trial divided by the number of trials.
+    4. @@Trial@@: One run of an investigation, often repeated to improve reliability.
+

@@ -1,8 +1,9 @@
-=================================================
-7C Applications of Electric Circuits Jumblewords
-=================================================
+======================================================
+7C Earthquakes, tsunamis and volcanoes Jumblewords
+======================================================
 
-Summary of Key Concepts 1
+
+Key Words 1
 =========================
 
 .. wordjumble::
@@ -14,12 +15,11 @@ Summary of Key Concepts 1
     :fit:
     :uppercase:
 
-    sensor proximity distance signal
+    evacuation seawall hawaii crater
 
 ----
 
-
-Summary of Key Concepts 2
+Key Words 2
 =========================
 
 .. wordjumble::
@@ -31,12 +31,12 @@ Summary of Key Concepts 2
     :fit:
     :uppercase:
 
-    ultrasonic infrared obstacles security
+    earthquake fault seismic waves
 
 ----
 
-Summary of Key Concepts 3
-==============================
+Key Words 3
+=========================
 
 .. wordjumble::
     :keep-first:
@@ -47,4 +47,52 @@ Summary of Key Concepts 3
     :fit:
     :uppercase:
 
-    thermistor photoresistor temperature resistance
+    magnitude intensity intraplate seismometer
+
+----
+
+Key Words 4
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    tsunami volcano hotspot
+
+----
+
+Key Words 5
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    lava pyroclastic flow
+
+----
+
+Key Words 6
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    tuned mass damper

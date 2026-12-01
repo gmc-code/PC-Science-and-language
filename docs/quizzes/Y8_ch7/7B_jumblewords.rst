@@ -1,8 +1,9 @@
-===========================================
-7B Series and Parallel Circuits Jumblewords
-===========================================
+===================================================
+7B Interactions at plate boundaries Jumblewords
+===================================================
 
-Summary of Key Concepts 1
+
+Key Words 1
 =========================
 
 .. wordjumble::
@@ -14,12 +15,11 @@ Summary of Key Concepts 1
     :fit:
     :uppercase:
 
-    circuit conductor battery wires
+    himalayas iceland friction density
 
 ----
 
-
-Summary of Key Concepts 2
+Key Words 2
 =========================
 
 .. wordjumble::
@@ -31,12 +31,12 @@ Summary of Key Concepts 2
     :fit:
     :uppercase:
 
-    voltage current resistance volts
+    plate boundary divergent convergent
 
 ----
 
-Summary of Key Concepts 3
-==============================
+Key Words 3
+=========================
 
 .. wordjumble::
     :keep-first:
@@ -47,4 +47,52 @@ Summary of Key Concepts 3
     :fit:
     :uppercase:
 
-    voltmeter ammeter multimeter switch
+    transform magma rift valley
+
+----
+
+Key Words 4
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    subduction ocean trench
+
+----
+
+Key Words 5
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    ridge push slab
+
+----
+
+Key Words 6
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    pull convection currents

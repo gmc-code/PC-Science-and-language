@@ -1,8 +1,9 @@
-======================================================================
-6D: Everyday Energy Efficiency Jumblewords
-======================================================================
+========================================
+6D Everyday efficiency Jumblewords
+========================================
 
-Summary of Key Concepts 1
+
+Key Words 1
 =========================
 
 .. wordjumble::
@@ -14,11 +15,11 @@ Summary of Key Concepts 1
     :fit:
     :uppercase:
 
-    rating consumption power efficient kilowatt-hours watts
+    orientation mudbrick concrete ventilation
 
 ----
 
-Summary of Key Concepts 2
+Key Words 2
 =========================
 
 .. wordjumble::
@@ -30,5 +31,36 @@ Summary of Key Concepts 2
     :fit:
     :uppercase:
 
-    appliances passive solar thermal materials insulation
+    efficiency energy rating consumption
 
+----
+
+Key Words 3
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    power watt kilowatt passive
+
+----
+
+Key Words 4
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    solar thermal mass insulation

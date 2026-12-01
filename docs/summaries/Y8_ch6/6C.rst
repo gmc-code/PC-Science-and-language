@@ -1,78 +1,71 @@
-================================================
-6C Waste Energy Worksheet
-================================================
+===================================
+6C Waste Energy
+===================================
 
-Summary of Key Concepts 1
-----------------------------------------
+Useful and Waste Energy
+===================================================
 
-* Energy by-products are extra, usually unwanted, forms of energy produced during energy transfers or transformations.
-* Input energy is the total amount of energy going into an energy transfer or transformation system.
-* Output energy is the total energy coming out of an energy transfer or transformation system.
-* Useful energy is output energy that is needed and used by us for a specific purpose.
-* Waste energy is output energy that is not useful to us, usually released as thermal energy, sound, or light.
-
-* **Key Terms:**
-
-  * **By-product**: An extra, usually unwanted, form of energy.
-  * **Useful Energy**: Output energy that is useful to us.
-  * **Waste Energy**: Output energy that is not useful.
-
-
-----
-
-Fill-in-the-Blanks 1
-----------------------------------------
-
-.. cloze::
-
-    1. Energy @@by-products@@ are extra forms of energy produced during energy @@transfers@@ or transformations.
-    2. @@Useful@@ energy is output energy that is needed and used by us for a specific purpose.
-    3. @@Input@@ energy is the total amount of energy going in, while @@output@@ energy is the total coming out.
-    4. @@Waste energy@@ is output energy that is not useful to us, usually released as @@thermal@@ energy, sound, or light.
-
-----
-
-Summary of Key Concepts 2
-----------------------------------------
-
-* Efficient means maximising useful output energy while creating the smallest possible amount of waste energy.
-* Conduction transfers thermal energy through direct contact between particles in a solid, liquid, or gas, and works best in solids.
-* Convection transfers heat through the movement of liquids or gases.
-* Radiation transfers heat via electromagnetic waves and needs no particles, so it can cross empty space.
+* Energy transformations produce energy by-products.
+* Useful energy serves a purpose, while waste energy does not.
+* An incandescent globe turns only about 10% of its energy into light.
+* LED globes are efficient because they produce little waste heat.
 
 * **Key Terms:**
 
-  * **Efficient**: Turning most input energy into useful output.
-  * **Conduction**: Heat transfer through direct particle contact.
-  * **Convection**: Heat transfer through moving liquids or gases.
-  * **Radiation**: Heat transfer through electromagnetic waves.
+  * **Energy By-products**: Secondary forms of energy present in the output of an energy transfer or transformation.
+  * **Useful Energy**: Output energy or by-products that serve a purpose for us.
+  * **Waste Energy**: Output energy or by-products that are not useful to us.
+  * **Efficient**: Producing the useful output with only a small amount of waste energy.
+  * **Incandescent Globe**: An older light globe that turns most of its energy into waste heat.
+  * **LED Globe**: An efficient light globe that produces much less waste heat.
 
-----
-
-Fill-in-the-Blanks 2
-----------------------------------------
 
 .. cloze::
 
-    1. @@Convection@@ transfers heat through the @@movement@@ of liquids or gases.
-    2. @@Efficient@@ means maximising useful output energy while creating the smallest possible amount of @@waste@@ energy.
-    3. @@Conduction@@ transfers thermal energy through direct @@contact@@ between particles in a solid, liquid, or gas.
+    1. Energy transformations produce energy @@by-products@@.
+    2. @@LED@@ globes are efficient because they produce little waste heat.
+    3. @@Useful@@ energy serves a purpose, while waste energy does not.
+    4. An incandescent globe turns only about @@10@@% of its energy into light.
 
+----
+
+Heat Transfer
+===================================================
+
+* Conduction transfers heat through direct contact between particles.
+* Convection transfers heat by the movement of liquids or gases.
+* Radiation transfers heat by electromagnetic waves without a medium.
+
+* **Key Terms:**
+
+  * **Conduction**: Heat transfer through direct contact between particles.
+  * **Convection**: Heat transfer by the movement of liquids or gases.
+  * **Radiation**: Heat transfer through electromagnetic waves without needing a medium.
+
+
+.. cloze::
+
+    1. @@Radiation@@ transfers heat by electromagnetic waves without a medium.
+    2. @@Convection@@ transfers heat by the movement of liquids or gases.
+    3. @@Conduction@@ transfers heat through direct contact between particles.
 
 ----
 
 Matching Exercise
-----------------------------------------
+=================
 
 .. cloze::
 
-    1. @@Input Energy@@: The total energy going into an energy transfer or transformation.
-    2. @@Waste Energy@@: Energy by-products or output energy that is NOT useful to us.
-    3. @@Conduction@@: Thermal energy transfer through direct contact between particles.
-    4. @@Convection@@: Heat transfer through the movement of liquids or gases.
-    5. @@Efficient@@: Maximising output energy with a minimum of waste energy.
-    6. @@Useful Energy@@: Output energy or by-products that ARE useful to us.
-    7. @@Radiation@@: Heat transfer through electromagnetic waves without direct contact.
+    1. @@Energy by-products@@: Secondary forms of energy present in the output of an energy transfer or transformation.
+    2. @@Useful energy@@: Output energy or by-products that serve a purpose for us.
+    3. @@Waste energy@@: Output energy or by-products that are not useful to us.
+    4. @@Efficient@@: Producing the useful output with only a small amount of waste energy.
+    5. @@Convection@@: Heat transfer by the movement of liquids or gases.
 
+.. cloze::
 
+    1. @@Radiation@@: Heat transfer through electromagnetic waves without needing a medium.
+    2. @@Conduction@@: Heat transfer through direct contact between particles.
+    3. @@Incandescent globe@@: An older light globe that turns most of its energy into waste heat.
+    4. @@LED globe@@: An efficient light globe that produces much less waste heat.
 

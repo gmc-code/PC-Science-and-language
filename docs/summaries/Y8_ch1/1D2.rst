@@ -1,0 +1,73 @@
+===================================
+1D.2 Drawing Conclusions
+===================================
+
+The CER Framework
+===================================================
+
+* A conclusion answers the investigation question using evidence.
+* The CER framework structures a conclusion as claim, evidence and reasoning.
+* A claim is a statement that answers a question.
+* Reasoning explains how the evidence supports the claim using scientific ideas.
+
+* **Key Terms:**
+
+  * **Conclusion**: A statement that answers the investigation question using evidence.
+  * **CER Framework**: A way of structuring a conclusion as claim, evidence and reasoning.
+  * **Claim**: A statement that answers a question or makes an argument.
+  * **Evidence**: Data or research that supports or disproves a claim.
+
+
+.. cloze::
+
+    1. A @@conclusion@@ answers the investigation question using evidence.
+    2. The CER framework structures a conclusion as claim, @@evidence@@ and reasoning.
+    3. A @@claim@@ is a statement that answers a question.
+    4. @@Reasoning@@ explains how the evidence supports the claim using scientific ideas.
+
+----
+
+Evaluating Sources
+===================================================
+
+* An opinion is a personal belief that is not supported by proof.
+* An anecdote is a personal story that may not reflect what usually happens.
+* A primary source is a first-hand record of original research.
+* Credible sources are reliable, unbiased and produced by experts.
+
+* **Key Terms:**
+
+  * **Opinion**: A personal belief that is not supported by proof.
+  * **Anecdote**: A personal story that may not reflect what usually happens.
+  * **Primary Source**: A first-hand record of original scientific research or observations.
+  * **Secondary Source**: A source that summarises, analyses or interprets information from primary sources.
+  * **Credible Source**: A reliable, unbiased source produced by scientists or experts.
+
+
+.. cloze::
+
+    1. @@Credible@@ sources are reliable, unbiased and produced by experts.
+    2. An @@anecdote@@ is a personal story that may not reflect what usually happens.
+    3. An @@opinion@@ is a personal belief that is not supported by proof.
+    4. A @@primary@@ source is a first-hand record of original research.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Claim@@: A statement that answers a question or makes an argument.
+    2. @@Evidence@@: Data or research that supports or disproves a claim.
+    3. @@CER framework@@: A way of structuring a conclusion as claim, evidence and reasoning.
+    4. @@Opinion@@: A personal belief that is not supported by proof.
+    5. @@Anecdote@@: A personal story that may not reflect what usually happens.
+
+.. cloze::
+
+    1. @@Primary source@@: A first-hand record of original scientific research or observations.
+    2. @@Secondary source@@: A source that summarises, analyses or interprets information from primary sources.
+    3. @@Credible source@@: A reliable, unbiased source produced by scientists or experts.
+    4. @@Conclusion@@: A statement that answers the investigation question using evidence.
+

@@ -1,0 +1,108 @@
+===================================
+3C The Circulatory System
+===================================
+
+Blood
+===================================================
+
+* Blood delivers oxygen and nutrients and removes wastes.
+* The liquid part of blood is called plasma.
+* Red blood cells carry oxygen and white blood cells fight infection.
+* Platelets help blood to clot.
+
+* **Key Terms:**
+
+  * **Blood**: The liquid that circulates the body, delivering oxygen and nutrients and removing wastes.
+  * **Nutrients**: Substances a cell needs for survival.
+  * **Waste**: Substances a cell needs to get rid of.
+  * **Plasma**: The liquid part of blood that contains water, nutrients and waste.
+  * **Red Blood Cells**: Cells in the blood that transport oxygen to other cells of the body.
+  * **White Blood Cells**: Blood cells that are part of the immune system and fight infection.
+  * **Platelets**: Small cell fragments in the blood that help blood clot.
+
+
+.. cloze::
+
+    1. Blood delivers oxygen and nutrients and removes @@wastes@@.
+    2. The liquid part of blood is called @@plasma@@.
+    3. @@Platelets@@ help blood to clot.
+    4. Red blood cells carry @@oxygen@@ and white blood cells fight infection.
+
+----
+
+The Heart
+===================================================
+
+* The heart is a muscular organ that pumps blood around the body.
+* The two upper chambers are the atria and the two lower chambers are the ventricles.
+* The sides of the heart are labelled from the owner's perspective.
+* Mammals have a four-chambered heart, while fish have a two-chambered heart.
+
+* **Key Terms:**
+
+  * **Heart**: The muscular organ that pumps blood around the body.
+  * **Heart Rate**: The speed at which the heart beats.
+  * **Atria**: The upper chambers of the heart that receive blood and pass it to a ventricle.
+  * **Ventricles**: The lower chambers of the heart that pump blood out of the heart.
+
+
+.. cloze::
+
+    1. Mammals have a four-chambered heart, while fish have a @@two@@-chambered heart.
+    2. The heart is a muscular organ that @@pumps@@ blood around the body.
+    3. The sides of the heart are labelled from the @@owner's@@ perspective.
+    4. The two upper chambers are the @@atria@@ and the two lower chambers are the ventricles.
+
+----
+
+Blood Vessels
+===================================================
+
+* Arteries carry blood away from the heart under high pressure.
+* Veins carry blood back towards the heart.
+* Capillaries have walls one cell thick where substances are exchanged.
+* Blood leaving the lungs is oxygenated.
+
+* **Key Terms:**
+
+  * **Arteries**: Blood vessels that carry blood away from the heart.
+  * **Veins**: Blood vessels that carry blood towards the heart.
+  * **Capillaries**: Tiny blood vessels with walls one cell thick where substances are exchanged.
+  * **Oxygenated**: Filled with oxygen.
+  * **Deoxygenated**: Without oxygen.
+
+
+.. cloze::
+
+    1. Blood leaving the lungs is @@oxygenated@@.
+    2. @@Arteries@@ carry blood away from the heart under high pressure.
+    3. @@Capillaries@@ have walls one cell thick where substances are exchanged.
+    4. @@Veins@@ carry blood back towards the heart.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Nutrients@@: Substances a cell needs for survival.
+    2. @@Blood@@: The liquid that circulates the body, delivering oxygen and nutrients and removing wastes.
+    3. @@Waste@@: Substances a cell needs to get rid of.
+    4. @@Plasma@@: The liquid part of blood that contains water, nutrients and waste.
+    5. @@Red blood cells@@: Cells in the blood that transport oxygen to other cells of the body.
+    6. @@White blood cells@@: Blood cells that are part of the immune system and fight infection.
+    7. @@Platelets@@: Small cell fragments in the blood that help blood clot.
+    8. @@Heart@@: The muscular organ that pumps blood around the body.
+
+.. cloze::
+
+    1. @@Heart rate@@: The speed at which the heart beats.
+    2. @@Atria@@: The upper chambers of the heart that receive blood and pass it to a ventricle.
+    3. @@Ventricles@@: The lower chambers of the heart that pump blood out of the heart.
+    4. @@Arteries@@: Blood vessels that carry blood away from the heart.
+    5. @@Veins@@: Blood vessels that carry blood towards the heart.
+    6. @@Capillaries@@: Tiny blood vessels with walls one cell thick where substances are exchanged.
+    7. @@Oxygenated@@: Filled with oxygen.
+    8. @@Deoxygenated@@: Without oxygen.
+

@@ -1,0 +1,70 @@
+===================================
+1A.1 Developing Questions
+===================================
+
+Observations and Scientific Questions
+===================================================
+
+* Scientists gather information using their senses or measuring equipment; these are called observations.
+* Observations often lead to a scientific question that can be tested by investigation.
+* A scientific question asks whether changing one variable causes a change in another.
+* Questions about people's preferences, such as which soap people like best, are not testable scientific questions.
+
+* **Key Terms:**
+
+  * **Observation**: Information gathered using the senses or measuring equipment.
+  * **Scientific Question**: A question that can be tested by investigating whether changing one variable causes a change in another.
+  * **Fair Test**: An investigation in which only the independent variable is changed while all other variables are kept the same.
+
+
+.. cloze::
+
+    1. Questions about people's preferences, such as which soap people like best, are @@not@@ testable scientific questions.
+    2. Observations often lead to a @@scientific question@@ that can be tested by investigation.
+    3. A scientific question asks whether changing one @@variable@@ causes a change in another.
+    4. Scientists gather information using their senses or measuring equipment; these are called @@observations@@.
+
+----
+
+Variables and Relationships
+===================================================
+
+* The independent variable is the one that is deliberately changed.
+* The dependent variable is the one that is measured.
+* A correlation is when two variables change together, but it does not prove that one causes the other.
+* Causation means a change in one variable directly causes a change in another.
+* Science is cyclical: results often lead to new questions and hypotheses.
+
+* **Key Terms:**
+
+  * **Independent Variable**: The variable that is deliberately changed during an investigation.
+  * **Dependent Variable**: The variable that is measured to determine the effect of the independent variable.
+  * **Correlation**: A relationship where two variables change together, without showing that one causes the other.
+  * **Causation**: A relationship in which a change in one variable directly causes a change in another.
+  * **Causal Relationship**: A cause-and-effect relationship where a change in one variable causes a change in another.
+
+
+.. cloze::
+
+    1. Causation means a change in one variable directly @@causes@@ a change in another.
+    2. The @@dependent@@ variable is the one that is measured.
+    3. Science is @@cyclical@@: results often lead to new questions and hypotheses.
+    4. A @@correlation@@ is when two variables change together, but it does not prove that one causes the other.
+    5. The @@independent@@ variable is the one that is deliberately changed.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Observation@@: Information gathered using the senses or measuring equipment.
+    2. @@Scientific question@@: A question that can be tested by investigating whether changing one variable causes a change in another.
+    3. @@Independent variable@@: The variable that is deliberately changed during an investigation.
+    4. @@Dependent variable@@: The variable that is measured to determine the effect of the independent variable.
+    5. @@Causal relationship@@: A cause-and-effect relationship where a change in one variable causes a change in another.
+    6. @@Correlation@@: A relationship where two variables change together, without showing that one causes the other.
+    7. @@Causation@@: A relationship in which a change in one variable directly causes a change in another.
+    8. @@Fair test@@: An investigation in which only the independent variable is changed while all other variables are kept the same.
+

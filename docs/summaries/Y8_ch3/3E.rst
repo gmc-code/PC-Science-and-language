@@ -1,0 +1,100 @@
+===================================
+3E Plant Tissues and Organs
+===================================
+
+Plant Organ Systems
+===================================================
+
+* Plants have a shoot system above ground and a root system below ground.
+* Roots anchor the plant and absorb water and nutrients.
+* Root hair cells increase the surface area for absorption.
+* The stem holds the plant upright and connects roots to leaves.
+
+* **Key Terms:**
+
+  * **Shoot System**: The plant organs above ground, including the stem, leaves and reproductive organs.
+  * **Root System**: The plant organs that are usually underground.
+  * **Roots**: Plant organs that anchor the plant and absorb water and nutrients.
+  * **Root Hair Cells**: Root cells with hair-like extensions that increase the surface area for absorption.
+  * **Stem**: The plant organ that connects the roots to the leaves and holds the plant upright.
+
+
+.. cloze::
+
+    1. @@Root hair@@ cells increase the surface area for absorption.
+    2. Plants have a @@shoot@@ system above ground and a root system below ground.
+    3. Roots anchor the plant and absorb @@water@@ and nutrients.
+    4. The @@stem@@ holds the plant upright and connects roots to leaves.
+
+----
+
+Leaves and Photosynthesis
+===================================================
+
+* Leaves capture sunlight for photosynthesis.
+* Plants use sunlight, carbon dioxide and water to make sugar and oxygen.
+* Stomata are tiny pores that allow gas exchange.
+
+* **Key Terms:**
+
+  * **Leaves**: Plant organs that capture sunlight and are the site of photosynthesis.
+  * **Stomata**: Tiny pores on a leaf surface that allow gas exchange.
+  * **Photosynthesis**: The process where plants use sunlight, carbon dioxide and water to make sugar and oxygen.
+
+
+.. cloze::
+
+    1. @@Stomata@@ are tiny pores that allow gas exchange.
+    2. Leaves capture sunlight for @@photosynthesis@@.
+    3. Plants use sunlight, carbon dioxide and water to make @@sugar@@ and oxygen.
+
+----
+
+Plant Tissues
+===================================================
+
+* Dermal tissue is the protective outer layer of a plant.
+* Ground tissue is used for storage and support.
+* Xylem carries water and minerals up from the roots.
+* Phloem carries sugars from the leaves to the rest of the plant.
+
+* **Key Terms:**
+
+  * **Dermal Tissue**: The outer protective layer of a plant, also called the epidermis.
+  * **Ground Tissue**: Plant tissue inside the plant used for storage and support.
+  * **Vascular Tissue**: The transport tissue that moves substances around the plant.
+  * **Xylem**: Vascular tissue made of dead cells that carries water and minerals up from the roots.
+  * **Phloem**: Vascular tissue made of living cells that carries sugars from the leaves to the rest of the plant.
+
+
+.. cloze::
+
+    1. Ground tissue is used for storage and @@support@@.
+    2. @@Dermal@@ tissue is the protective outer layer of a plant.
+    3. @@Phloem@@ carries sugars from the leaves to the rest of the plant.
+    4. @@Xylem@@ carries water and minerals up from the roots.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Shoot system@@: The plant organs above ground, including the stem, leaves and reproductive organs.
+    2. @@Root system@@: The plant organs that are usually underground.
+    3. @@Roots@@: Plant organs that anchor the plant and absorb water and nutrients.
+    4. @@Root hair cells@@: Root cells with hair-like extensions that increase the surface area for absorption.
+    5. @@Stem@@: The plant organ that connects the roots to the leaves and holds the plant upright.
+    6. @@Leaves@@: Plant organs that capture sunlight and are the site of photosynthesis.
+    7. @@Stomata@@: Tiny pores on a leaf surface that allow gas exchange.
+
+.. cloze::
+
+    1. @@Photosynthesis@@: The process where plants use sunlight, carbon dioxide and water to make sugar and oxygen.
+    2. @@Dermal tissue@@: The outer protective layer of a plant, also called the epidermis.
+    3. @@Ground tissue@@: Plant tissue inside the plant used for storage and support.
+    4. @@Vascular tissue@@: The transport tissue that moves substances around the plant.
+    5. @@Xylem@@: Vascular tissue made of dead cells that carries water and minerals up from the roots.
+    6. @@Phloem@@: Vascular tissue made of living cells that carries sugars from the leaves to the rest of the plant.
+

@@ -1,0 +1,100 @@
+===================================
+8A Types of Rocks
+===================================
+
+Igneous Rocks
+===================================================
+
+* Igneous rocks form when magma or lava cools and solidifies.
+* Lava cools quickly to form extrusive igneous rocks with small crystals.
+* Magma cools slowly underground to form intrusive rocks with large crystals.
+* Granite is intrusive, while obsidian and pumice are extrusive.
+
+* **Key Terms:**
+
+  * **Lithosphere**: The rigid outer layer of Earth, made up of the crust and the uppermost mantle.
+  * **Igneous Rock**: Rock formed by the cooling and solidifying of magma or lava.
+  * **Magma**: Molten rock found beneath Earth's crust.
+  * **Lava**: Molten rock that flows out onto Earth's surface.
+  * **Extrusive Igneous Rock**: Igneous rock formed when lava cools quickly on Earth's surface.
+  * **Intrusive Igneous Rock**: Igneous rock formed when magma cools slowly within Earth's crust.
+  * **Crystals**: Solid materials with particles arranged in a definite pattern.
+
+
+.. cloze::
+
+    1. Lava cools quickly to form @@extrusive@@ igneous rocks with small crystals.
+    2. Magma cools slowly underground to form intrusive rocks with @@large@@ crystals.
+    3. @@Granite@@ is intrusive, while obsidian and pumice are extrusive.
+    4. Igneous rocks form when magma or lava @@cools@@ and solidifies.
+
+----
+
+Sedimentary Rocks
+===================================================
+
+* Weathering breaks rocks into small pieces called sediment.
+* Layers of sediment are squashed together by compaction.
+* Dissolved minerals glue particles together during cementation.
+* Sedimentary rocks often show layers and contain fossils.
+
+* **Key Terms:**
+
+  * **Sedimentary Rock**: Rock formed on Earth's surface from layers of sediment that are compacted and cemented.
+  * **Sediment**: Small pieces of rock, grains and minerals that are transported and deposited.
+  * **Compaction**: The weight of upper layers squashing the layers of sediment beneath.
+  * **Cementation**: Dissolved minerals filling the gaps between sediment particles and gluing them together.
+
+
+.. cloze::
+
+    1. Sedimentary rocks often show layers and contain @@fossils@@.
+    2. Dissolved minerals glue particles together during @@cementation@@.
+    3. Weathering breaks rocks into small pieces called @@sediment@@.
+    4. Layers of sediment are squashed together by @@compaction@@.
+
+----
+
+Metamorphic Rocks
+===================================================
+
+* Metamorphic rocks form when heat and pressure change existing rock.
+* The rock does not melt during metamorphism.
+* Limestone becomes marble and shale becomes slate.
+
+* **Key Terms:**
+
+  * **Metamorphic Rock**: Rock that has been changed from its original form by intense heat and pressure.
+  * **Parent Rock**: The original rock that is changed into a metamorphic rock.
+
+
+.. cloze::
+
+    1. Metamorphic rocks form when heat and @@pressure@@ change existing rock.
+    2. Limestone becomes @@marble@@ and shale becomes slate.
+    3. The rock does not @@melt@@ during metamorphism.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Lithosphere@@: The rigid outer layer of Earth, made up of the crust and the uppermost mantle.
+    2. @@Igneous rock@@: Rock formed by the cooling and solidifying of magma or lava.
+    3. @@Sedimentary rock@@: Rock formed on Earth's surface from layers of sediment that are compacted and cemented.
+    4. @@Metamorphic rock@@: Rock that has been changed from its original form by intense heat and pressure.
+    5. @@Magma@@: Molten rock found beneath Earth's crust.
+    6. @@Lava@@: Molten rock that flows out onto Earth's surface.
+    7. @@Extrusive igneous rock@@: Igneous rock formed when lava cools quickly on Earth's surface.
+
+.. cloze::
+
+    1. @@Intrusive igneous rock@@: Igneous rock formed when magma cools slowly within Earth's crust.
+    2. @@Crystals@@: Solid materials with particles arranged in a definite pattern.
+    3. @@Sediment@@: Small pieces of rock, grains and minerals that are transported and deposited.
+    4. @@Compaction@@: The weight of upper layers squashing the layers of sediment beneath.
+    5. @@Cementation@@: Dissolved minerals filling the gaps between sediment particles and gluing them together.
+    6. @@Parent rock@@: The original rock that is changed into a metamorphic rock.
+

@@ -1,0 +1,119 @@
+===================================
+2C Inside Cells
+===================================
+
+Cell Size
+===================================================
+
+* Cells are small so they have a high surface area to volume ratio.
+* Substances move in and out of cells by diffusion from high to low concentration.
+* A high ratio means substances can diffuse in and out faster.
+
+* **Key Terms:**
+
+  * **Surface Area To Volume Ratio**: The surface area of a cell divided by its volume.
+  * **Diffusion**: Movement of particles from a high concentration to a low concentration.
+
+
+.. cloze::
+
+    1. Cells are small so they have a high @@surface area to volume ratio@@.
+    2. A high ratio means substances can diffuse in and out @@faster@@.
+    3. Substances move in and out of cells by @@diffusion@@ from high to low concentration.
+
+----
+
+Organelles in All Cells
+===================================================
+
+* The cell membrane controls what enters and exits the cell.
+* Cytoplasm is a gel-like substance that fills the cell.
+* The nucleus is the control centre of the cell.
+* Mitochondria release energy from nutrients through respiration.
+
+* **Key Terms:**
+
+  * **Cell Membrane**: The layer that surrounds the cell and controls what enters and exits.
+  * **Cytoplasm**: A gel-like substance that fills the cell and gives it its shape.
+  * **Mitochondria**: Organelles that release energy from nutrients through respiration.
+  * **Respiration**: The process where cells use nutrients and oxygen to release energy.
+
+
+.. cloze::
+
+    1. The nucleus is the @@control@@ centre of the cell.
+    2. The @@cell membrane@@ controls what enters and exits the cell.
+    3. @@Mitochondria@@ release energy from nutrients through respiration.
+    4. @@Cytoplasm@@ is a gel-like substance that fills the cell.
+
+----
+
+Making and Transporting Proteins
+===================================================
+
+* Ribosomes assemble proteins.
+* The endoplasmic reticulum folds and modifies proteins.
+* The Golgi apparatus sorts and packages proteins into vesicles.
+
+* **Key Terms:**
+
+  * **Ribosome**: An organelle that assembles proteins.
+  * **Endoplasmic Reticulum**: An organelle that folds, modifies and packages proteins.
+  * **Golgi Apparatus**: An organelle that processes, sorts and packages proteins for transport.
+  * **Vesicle**: A small sac that transports substances within or out of the cell.
+
+
+.. cloze::
+
+    1. @@Ribosomes@@ assemble proteins.
+    2. The @@endoplasmic reticulum@@ folds and modifies proteins.
+    3. The Golgi apparatus sorts and packages proteins into @@vesicles@@.
+
+----
+
+Plant Cells
+===================================================
+
+* Plant and fungal cells have a rigid cell wall for support.
+* Chloroplasts are found only in plant cells and carry out photosynthesis.
+* Plant cells usually have one large central vacuole.
+
+* **Key Terms:**
+
+  * **Cell Wall**: A rigid outer layer that gives protection and support to plant and fungal cells.
+  * **Chloroplast**: The organelle in plant cells where light energy is converted into sugar.
+  * **Vacuole**: An organelle that stores nutrients, waste products and water.
+  * **Photosynthesis**: The process plants use to convert light energy into sugar.
+
+
+.. cloze::
+
+    1. Plant cells usually have one large central @@vacuole@@.
+    2. Plant and fungal cells have a rigid @@cell wall@@ for support.
+    3. @@Chloroplasts@@ are found only in plant cells and carry out photosynthesis.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Surface area to volume ratio@@: The surface area of a cell divided by its volume.
+    2. @@Diffusion@@: Movement of particles from a high concentration to a low concentration.
+    3. @@Cytoplasm@@: A gel-like substance that fills the cell and gives it its shape.
+    4. @@Cell membrane@@: The layer that surrounds the cell and controls what enters and exits.
+    5. @@Ribosome@@: An organelle that assembles proteins.
+    6. @@Endoplasmic reticulum@@: An organelle that folds, modifies and packages proteins.
+    7. @@Golgi apparatus@@: An organelle that processes, sorts and packages proteins for transport.
+
+.. cloze::
+
+    1. @@Vesicle@@: A small sac that transports substances within or out of the cell.
+    2. @@Cell wall@@: A rigid outer layer that gives protection and support to plant and fungal cells.
+    3. @@Vacuole@@: An organelle that stores nutrients, waste products and water.
+    4. @@Chloroplast@@: The organelle in plant cells where light energy is converted into sugar.
+    5. @@Mitochondria@@: Organelles that release energy from nutrients through respiration.
+    6. @@Photosynthesis@@: The process plants use to convert light energy into sugar.
+    7. @@Respiration@@: The process where cells use nutrients and oxygen to release energy.
+

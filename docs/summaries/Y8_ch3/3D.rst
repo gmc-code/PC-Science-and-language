@@ -1,0 +1,104 @@
+===================================
+3D The Respiratory System
+===================================
+
+Breathing
+===================================================
+
+* Cells need oxygen for cellular respiration, which produces carbon dioxide.
+* During inhalation, the diaphragm contracts and chest volume increases.
+* Increasing chest volume decreases air pressure, so air flows in.
+* During exhalation, the diaphragm relaxes and air is pushed out.
+
+* **Key Terms:**
+
+  * **Cellular Respiration**: An energy-producing reaction in cells that uses oxygen and produces carbon dioxide.
+  * **Breathing**: Bringing air into, and releasing air from, the body.
+  * **Inhalation**: Breathing in, when the diaphragm and rib muscles contract and air is drawn into the lungs.
+  * **Exhalation**: Breathing out, when the diaphragm and rib muscles relax and air is pushed out.
+  * **Diaphragm**: A dome-shaped muscle under the lungs that contracts and relaxes to drive breathing.
+
+
+.. cloze::
+
+    1. During exhalation, the diaphragm @@relaxes@@ and air is pushed out.
+    2. During @@inhalation@@, the diaphragm contracts and chest volume increases.
+    3. Cells need oxygen for @@cellular respiration@@, which produces carbon dioxide.
+    4. Increasing chest volume @@decreases@@ air pressure, so air flows in.
+
+----
+
+The Airway
+===================================================
+
+* Air passes through the pharynx, larynx and trachea.
+* The epiglottis stops food from entering the trachea.
+* The trachea splits into two bronchi, which branch into bronchioles.
+* Bronchioles end in tiny air sacs called alveoli.
+
+* **Key Terms:**
+
+  * **Pharynx**: The throat, where air and food pass.
+  * **Epiglottis**: A flap of tissue that stops food entering the trachea during swallowing.
+  * **Larynx**: The voice box, which contains vocal cords that vibrate to produce sound.
+  * **Trachea**: The windpipe that carries air to the lungs.
+  * **Bronchi**: The two large tubes that carry air from the trachea into each lung.
+  * **Bronchioles**: Small branching tubes in the lungs that lead to the alveoli.
+
+
+.. cloze::
+
+    1. Bronchioles end in tiny air sacs called @@alveoli@@.
+    2. The @@epiglottis@@ stops food from entering the trachea.
+    3. The trachea splits into two @@bronchi@@, which branch into bronchioles.
+    4. Air passes through the pharynx, larynx and @@trachea@@.
+
+----
+
+Gas Exchange
+===================================================
+
+* Gas exchange happens in the alveoli, whose walls are one cell thick.
+* Oxygen moves into the blood and carbon dioxide moves out.
+* Respiratory surfaces must be moist so gases can dissolve.
+* Fish use gills to absorb dissolved oxygen from water.
+
+* **Key Terms:**
+
+  * **Alveoli**: Tiny air sacs with walls one cell thick where gas exchange happens.
+  * **Gas Exchange**: Oxygen moving into the blood and carbon dioxide moving out.
+  * **Gills**: Organs fish use to absorb dissolved oxygen from water.
+
+
+.. cloze::
+
+    1. Respiratory surfaces must be @@moist@@ so gases can dissolve.
+    2. Gas exchange happens in the alveoli, whose walls are one cell @@thick@@.
+    3. Fish use @@gills@@ to absorb dissolved oxygen from water.
+    4. Oxygen moves into the blood and @@carbon dioxide@@ moves out.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Cellular respiration@@: An energy-producing reaction in cells that uses oxygen and produces carbon dioxide.
+    2. @@Breathing@@: Bringing air into, and releasing air from, the body.
+    3. @@Inhalation@@: Breathing in, when the diaphragm and rib muscles contract and air is drawn into the lungs.
+    4. @@Exhalation@@: Breathing out, when the diaphragm and rib muscles relax and air is pushed out.
+    5. @@Diaphragm@@: A dome-shaped muscle under the lungs that contracts and relaxes to drive breathing.
+    6. @@Pharynx@@: The throat, where air and food pass.
+    7. @@Epiglottis@@: A flap of tissue that stops food entering the trachea during swallowing.
+
+.. cloze::
+
+    1. @@Larynx@@: The voice box, which contains vocal cords that vibrate to produce sound.
+    2. @@Trachea@@: The windpipe that carries air to the lungs.
+    3. @@Bronchi@@: The two large tubes that carry air from the trachea into each lung.
+    4. @@Bronchioles@@: Small branching tubes in the lungs that lead to the alveoli.
+    5. @@Alveoli@@: Tiny air sacs with walls one cell thick where gas exchange happens.
+    6. @@Gas exchange@@: Oxygen moving into the blood and carbon dioxide moving out.
+    7. @@Gills@@: Organs fish use to absorb dissolved oxygen from water.
+

@@ -1,0 +1,94 @@
+===================================
+8D Rocks and Society
+===================================
+
+Rocks as Resources
+===================================================
+
+* Valuable resources from rocks support infrastructure and technology.
+* An ore is a rock containing useful metals or minerals.
+* Basalt is a good insulator because it has tiny air spaces.
+* Marble is hard and resistant to scratching.
+
+* **Key Terms:**
+
+  * **Valuable Resources**: Substances that are useful to the economy, infrastructure and materials of today.
+  * **Ore**: A naturally occurring rock that contains useful metals or minerals that can be extracted.
+
+
+.. cloze::
+
+    1. An @@ore@@ is a rock containing useful metals or minerals.
+    2. Basalt is a good @@insulator@@ because it has tiny air spaces.
+    3. Marble is hard and resistant to @@scratching@@.
+    4. Valuable @@resources@@ from rocks support infrastructure and technology.
+
+----
+
+Mining
+===================================================
+
+* Mine exploration checks whether there is enough of a resource to mine.
+* Open-cut mining is used to extract coal.
+* In situ leach mining is used to extract uranium.
+* Palaeontologists study fossils uncovered by mining.
+
+* **Key Terms:**
+
+  * **Mining**: The process of extracting valuable rocks, ores and minerals from Earth's crust.
+  * **Mine Exploration**: Investigating whether enough of a resource is present to make mining worthwhile.
+  * **Open-cut Mining**: Removing material from the surface, often used to extract coal.
+  * **In Situ Leach Mining**: Pumping a solution underground to dissolve a mineral such as uranium and bring it to the surface.
+  * **Palaeontologist**: A scientist who studies ancient life using fossils.
+
+
+.. cloze::
+
+    1. @@Mine exploration@@ checks whether there is enough of a resource to mine.
+    2. Palaeontologists study @@fossils@@ uncovered by mining.
+    3. In situ leach mining is used to extract @@uranium@@.
+    4. @@Open-cut@@ mining is used to extract coal.
+
+----
+
+Impacts of Mining
+===================================================
+
+* Clearing land can cause biodiversity loss.
+* Mining can cause land degradation and water pollution.
+* Rehabilitation restores land after mining by replanting native vegetation.
+
+* **Key Terms:**
+
+  * **Biodiversity Loss**: A reduction in the variety of living things in an area.
+  * **Land Degradation**: Damage to land that reduces its quality, such as soil loss and erosion.
+  * **Rehabilitation**: Restoring land after mining by reshaping it and replanting native vegetation.
+
+
+.. cloze::
+
+    1. Clearing land can cause @@biodiversity@@ loss.
+    2. Mining can cause land degradation and @@water@@ pollution.
+    3. @@Rehabilitation@@ restores land after mining by replanting native vegetation.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Valuable resources@@: Substances that are useful to the economy, infrastructure and materials of today.
+    2. @@Ore@@: A naturally occurring rock that contains useful metals or minerals that can be extracted.
+    3. @@Mining@@: The process of extracting valuable rocks, ores and minerals from Earth's crust.
+    4. @@Mine exploration@@: Investigating whether enough of a resource is present to make mining worthwhile.
+    5. @@Open-cut mining@@: Removing material from the surface, often used to extract coal.
+
+.. cloze::
+
+    1. @@In situ leach mining@@: Pumping a solution underground to dissolve a mineral such as uranium and bring it to the surface.
+    2. @@Palaeontologist@@: A scientist who studies ancient life using fossils.
+    3. @@Biodiversity loss@@: A reduction in the variety of living things in an area.
+    4. @@Land degradation@@: Damage to land that reduces its quality, such as soil loss and erosion.
+    5. @@Rehabilitation@@: Restoring land after mining by reshaping it and replanting native vegetation.
+

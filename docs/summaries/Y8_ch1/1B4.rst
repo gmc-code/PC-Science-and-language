@@ -1,0 +1,68 @@
+===================================
+1B.4 Units
+===================================
+
+SI Units
+===================================================
+
+* Scientists use SI units so that measurements can be compared around the world.
+* The SI unit of mass is the kilogram and the SI unit of length is the metre.
+* A derived unit combines base units, such as metres per second for speed.
+* Using a standard unit means everyone measures in the same way.
+
+* **Key Terms:**
+
+  * **SI Units**: The International System of Units used by scientists in most countries.
+  * **Standard Unit**: An agreed unit of measurement that everyone uses so results can be compared.
+  * **Derived Unit**: A unit made by combining base units, such as metres per second for speed.
+  * **Kilogram**: The SI unit of mass.
+  * **Metre**: The SI unit of length.
+
+
+.. cloze::
+
+    1. Scientists use @@SI units@@ so that measurements can be compared around the world.
+    2. The SI unit of mass is the @@kilogram@@ and the SI unit of length is the metre.
+    3. A @@derived@@ unit combines base units, such as metres per second for speed.
+    4. Using a @@standard@@ unit means everyone measures in the same way.
+
+----
+
+Writing Numbers
+===================================================
+
+* Scientific notation uses powers of ten to write very large or small numbers.
+* In scientific notation, 5 000 000 is written as 5 × 10⁶ because the decimal point moves 6 places.
+* Rounding shortens a number but reduces its detail.
+* Significant figures show how exact a measurement is.
+
+* **Key Terms:**
+
+  * **Scientific Notation**: A way of writing very large or very small numbers using powers of ten.
+  * **Significant Figures**: The digits in a measurement that show how exact the measurement is.
+  * **Rounding**: Shortening a number to a given place value, which reduces its detail.
+
+
+.. cloze::
+
+    1. @@Rounding@@ shortens a number but reduces its detail.
+    2. In scientific notation, 5 000 000 is written as 5 × 10⁶ because the decimal point moves @@6@@ places.
+    3. @@Significant figures@@ show how exact a measurement is.
+    4. @@Scientific notation@@ uses powers of ten to write very large or small numbers.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@SI units@@: The International System of Units used by scientists in most countries.
+    2. @@Standard unit@@: An agreed unit of measurement that everyone uses so results can be compared.
+    3. @@Derived unit@@: A unit made by combining base units, such as metres per second for speed.
+    4. @@Scientific notation@@: A way of writing very large or very small numbers using powers of ten.
+    5. @@Significant figures@@: The digits in a measurement that show how exact the measurement is.
+    6. @@Rounding@@: Shortening a number to a given place value, which reduces its detail.
+    7. @@Kilogram@@: The SI unit of mass.
+    8. @@Metre@@: The SI unit of length.
+

@@ -1,0 +1,81 @@
+===================================
+1E.1 Scientific Reporting
+===================================
+
+Structure of a Scientific Report
+===================================================
+
+* A scientific report has a set structure so scientists everywhere can understand it.
+* The aim states the purpose of the investigation.
+* The results section presents data in tables and graphs.
+* Data analysis describes and interprets the patterns and trends.
+* The RERUN format helps write a conclusion: restate, explain, results, uncertainties, new questions.
+
+* **Key Terms:**
+
+  * **Scientific Report**: A document with a set structure that communicates an investigation.
+  * **Aim**: A statement of the purpose of an investigation.
+  * **Results**: The data collected in an investigation, shown in tables and graphs.
+  * **Data Analysis**: Describing and interpreting the patterns and trends in results.
+  * **RERUN**: A format for writing a conclusion that covers restate, explain, results, uncertainties, new questions.
+
+
+.. cloze::
+
+    1. Data @@analysis@@ describes and interprets the patterns and trends.
+    2. A @@scientific report@@ has a set structure so scientists everywhere can understand it.
+    3. The RERUN format helps write a @@conclusion@@: restate, explain, results, uncertainties, new questions.
+    4. The @@results@@ section presents data in tables and graphs.
+    5. The @@aim@@ states the purpose of the investigation.
+
+----
+
+Scientific Language
+===================================================
+
+* Reports use formal language that avoids slang.
+* Objective writing is based on evidence rather than opinions.
+* The method is written in the past tense because it describes what was done.
+* Scientific facts are written in the present tense.
+* Writers consider their audience and purpose.
+
+* **Key Terms:**
+
+  * **Formal Language**: Objective, precise language that avoids slang and informal expressions.
+  * **Objective Writing**: Writing based on evidence and observations rather than personal opinions or emotions.
+  * **Past Tense**: A verb tense used to describe actions or observations that have already happened.
+  * **Present Tense**: A verb tense used to describe scientific facts and accepted theories.
+  * **Audience**: The people for whom a piece of communication is intended.
+  * **Purpose**: The reason for communicating information, such as informing, explaining or persuading.
+
+
+.. cloze::
+
+    1. Objective writing is based on @@evidence@@ rather than opinions.
+    2. Scientific facts are written in the @@present@@ tense.
+    3. Writers consider their @@audience@@ and purpose.
+    4. Reports use @@formal@@ language that avoids slang.
+    5. The method is written in the @@past@@ tense because it describes what was done.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Scientific report@@: A document with a set structure that communicates an investigation.
+    2. @@Aim@@: A statement of the purpose of an investigation.
+    3. @@Results@@: The data collected in an investigation, shown in tables and graphs.
+    4. @@Data analysis@@: Describing and interpreting the patterns and trends in results.
+    5. @@RERUN@@: A format for writing a conclusion that covers restate, explain, results, uncertainties, new questions.
+    6. @@Audience@@: The people for whom a piece of communication is intended.
+
+.. cloze::
+
+    1. @@Purpose@@: The reason for communicating information, such as informing, explaining or persuading.
+    2. @@Formal language@@: Objective, precise language that avoids slang and informal expressions.
+    3. @@Objective writing@@: Writing based on evidence and observations rather than personal opinions or emotions.
+    4. @@Past tense@@: A verb tense used to describe actions or observations that have already happened.
+    5. @@Present tense@@: A verb tense used to describe scientific facts and accepted theories.
+

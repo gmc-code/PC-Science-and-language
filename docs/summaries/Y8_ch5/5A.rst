@@ -1,0 +1,73 @@
+===================================
+5A Physical Change
+===================================
+
+What is a Physical Change?
+===================================================
+
+* A physical change alters a substance's physical properties without making a new substance.
+* Signs of physical change include changes in shape, size, colour and state.
+* Melting, freezing and evaporating are changes of state.
+* Many, but not all, physical changes are reversible.
+
+* **Key Terms:**
+
+  * **Physical Change**: A change to a substance's physical properties without forming a new substance.
+  * **Properties**: Characteristics that can be measured or observed.
+  * **Reversible**: Able to be undone so the substance returns to its original form.
+  * **Change Of State**: A physical change such as melting, freezing or evaporating.
+  * **Dissolving**: When a solid spreads evenly through a liquid to form a solution.
+
+
+.. cloze::
+
+    1. Signs of physical change include changes in shape, size, @@colour@@ and state.
+    2. A physical change alters a substance's @@physical@@ properties without making a new substance.
+    3. Many, but not all, physical changes are @@reversible@@.
+    4. Melting, freezing and evaporating are changes of @@state@@.
+
+----
+
+Particles and Conservation of Mass
+===================================================
+
+* The law of conservation of mass states that matter cannot be created or destroyed.
+* In a physical change, no bonds between atoms are broken.
+* When a liquid boils, its particles move faster and further apart.
+* The particle model shows how particles behave during a change.
+
+* **Key Terms:**
+
+  * **Matter**: Anything that takes up volume and has mass.
+  * **Law Of Conservation Of Mass**: A scientific principle stating that matter cannot be created or destroyed.
+  * **Particle Model**: A model that shows the arrangement and behaviour of particles during a change.
+  * **Bonds**: The chemical links between atoms.
+
+
+.. cloze::
+
+    1. When a liquid boils, its particles move faster and further @@apart@@.
+    2. The law of conservation of mass states that matter cannot be created or @@destroyed@@.
+    3. The @@particle model@@ shows how particles behave during a change.
+    4. In a physical change, no @@bonds@@ between atoms are broken.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Matter@@: Anything that takes up volume and has mass.
+    2. @@Physical change@@: A change to a substance's physical properties without forming a new substance.
+    3. @@Law of conservation of mass@@: A scientific principle stating that matter cannot be created or destroyed.
+    4. @@Particle model@@: A model that shows the arrangement and behaviour of particles during a change.
+    5. @@Properties@@: Characteristics that can be measured or observed.
+
+.. cloze::
+
+    1. @@Bonds@@: The chemical links between atoms.
+    2. @@Reversible@@: Able to be undone so the substance returns to its original form.
+    3. @@Change of state@@: A physical change such as melting, freezing or evaporating.
+    4. @@Dissolving@@: When a solid spreads evenly through a liquid to form a solution.
+

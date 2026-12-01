@@ -1,0 +1,68 @@
+===================================
+8C The Rock Cycle
+===================================
+
+Processes in the Rock Cycle
+===================================================
+
+* The rock cycle has no beginning or end.
+* Weathering breaks rocks down and erosion moves the pieces.
+* Sediment settles in layers during deposition.
+* Molten rock forms crystals during crystallisation.
+* Any rock can melt to form magma if it gets hot enough.
+
+* **Key Terms:**
+
+  * **Rock Cycle**: A cycle of processes that form and change igneous, sedimentary and metamorphic rocks.
+  * **Crystallisation**: The process where molten rock or dissolved minerals cool and form crystals.
+  * **Weathering**: Breaking down rocks on the surface of Earth.
+  * **Erosion**: The movement of weathered rock and sediment by water, wind, ice or gravity.
+  * **Deposition**: When transported sediment is dropped and settles in layers.
+  * **Melting**: Rock changing into molten magma at very high temperatures.
+
+
+.. cloze::
+
+    1. Molten rock forms crystals during @@crystallisation@@.
+    2. Sediment settles in layers during @@deposition@@.
+    3. Any rock can @@melt@@ to form magma if it gets hot enough.
+    4. @@Weathering@@ breaks rocks down and erosion moves the pieces.
+    5. The rock cycle has no @@beginning@@ or end.
+
+----
+
+Evidence and Timescales
+===================================================
+
+* Scientists use indicators such as minerals, layers and fossils.
+* Fossils are most often found in sedimentary rocks.
+* Lava can cool in days, but large magma bodies take millions of years.
+
+* **Key Terms:**
+
+  * **Indicators**: Signs that suggest the existence of a characteristic.
+  * **Timescale**: The length of time over which a process occurs.
+
+
+.. cloze::
+
+    1. Lava can cool in days, but large magma bodies take @@millions@@ of years.
+    2. Fossils are most often found in @@sedimentary@@ rocks.
+    3. Scientists use @@indicators@@ such as minerals, layers and fossils.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Rock cycle@@: A cycle of processes that form and change igneous, sedimentary and metamorphic rocks.
+    2. @@Crystallisation@@: The process where molten rock or dissolved minerals cool and form crystals.
+    3. @@Weathering@@: Breaking down rocks on the surface of Earth.
+    4. @@Erosion@@: The movement of weathered rock and sediment by water, wind, ice or gravity.
+    5. @@Deposition@@: When transported sediment is dropped and settles in layers.
+    6. @@Melting@@: Rock changing into molten magma at very high temperatures.
+    7. @@Indicators@@: Signs that suggest the existence of a characteristic.
+    8. @@Timescale@@: The length of time over which a process occurs.
+

@@ -1,0 +1,75 @@
+===================================
+4A Atoms and Elements
+===================================
+
+Matter and Atoms
+===================================================
+
+* Matter is anything that has mass and takes up space.
+* All matter is made of tiny particles.
+* An atom is the smallest particle of an element that keeps its properties.
+* Atomic theory states that all matter is made of atoms.
+
+* **Key Terms:**
+
+  * **Matter**: Anything that has mass and takes up space.
+  * **Particle**: Any small piece of matter.
+  * **Atom**: The smallest particle of an element that still has the properties of that element.
+  * **Atomic Theory**: The idea that all matter is made of tiny particles called atoms.
+
+
+.. cloze::
+
+    1. Atomic theory states that all matter is made of @@atoms@@.
+    2. All matter is made of tiny @@particles@@.
+    3. @@Matter@@ is anything that has mass and takes up space.
+    4. An @@atom@@ is the smallest particle of an element that keeps its properties.
+
+----
+
+Elements
+===================================================
+
+* An element is a pure substance made of only one type of atom.
+* There are 118 known elements, and about 90 occur naturally.
+* Helium and neon are monatomic, existing as single atoms.
+* Oxygen gas exists as molecules of two bonded atoms.
+* Carbon in graphite and metals such as iron form giant lattices.
+
+* **Key Terms:**
+
+  * **Element**: A pure substance made from only one type of atom.
+  * **Pure Substance**: A substance that contains only one type of particle.
+  * **Molecule**: Two or more non-metal atoms chemically bonded together.
+  * **Monatomic**: Describes an element that exists as single atoms, such as helium and neon.
+  * **Lattice**: A giant three-dimensional network of bonded atoms.
+
+
+.. cloze::
+
+    1. Carbon in graphite and metals such as iron form giant @@lattices@@.
+    2. Helium and neon are @@monatomic@@, existing as single atoms.
+    3. There are @@118@@ known elements, and about 90 occur naturally.
+    4. Oxygen gas exists as @@molecules@@ of two bonded atoms.
+    5. An @@element@@ is a pure substance made of only one type of atom.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Matter@@: Anything that has mass and takes up space.
+    2. @@Particle@@: Any small piece of matter.
+    3. @@Atom@@: The smallest particle of an element that still has the properties of that element.
+    4. @@Element@@: A pure substance made from only one type of atom.
+    5. @@Pure substance@@: A substance that contains only one type of particle.
+
+.. cloze::
+
+    1. @@Molecule@@: Two or more non-metal atoms chemically bonded together.
+    2. @@Monatomic@@: Describes an element that exists as single atoms, such as helium and neon.
+    3. @@Lattice@@: A giant three-dimensional network of bonded atoms.
+    4. @@Atomic theory@@: The idea that all matter is made of tiny particles called atoms.
+

@@ -1,0 +1,106 @@
+====================================
+9A Properties of Electric Circuits
+====================================
+
+Electric Circuits
+===================================================
+
+* An electric circuit is a closed loop that allows electricity to flow.
+* Electricity is the flow of charged particles, usually electrons.
+* A circuit needs a power supply, conducting wires and a load.
+* If there is a break, such as an open switch, current stops flowing.
+
+* **Key Terms:**
+
+  * **Electric Circuit**: A closed loop that allows electricity to flow.
+  * **Electricity**: The flow of charged particles, usually electrons.
+  * **Electrons**: Tiny charged particles that flow through a conducting material.
+  * **Power Supply**: A device such as a battery that provides electrical energy to a circuit.
+  * **Load**: Any electrical component that transforms electrical energy into other forms, such as a light bulb.
+  * **Conducting Wires**: Wires that connect the components of a circuit and carry the current.
+  * **Closed Circuit**: A circuit with an unbroken pathway so electrons can flow.
+  * **Open Circuit**: A circuit with a break in the pathway so electrons cannot flow.
+
+
+.. cloze::
+
+    1. If there is a break, such as an @@open@@ switch, current stops flowing.
+    2. An electric @@circuit@@ is a closed loop that allows electricity to flow.
+    3. Electricity is the flow of charged particles, usually @@electrons@@.
+    4. A circuit needs a power supply, conducting wires and a @@load@@.
+
+----
+
+Voltage, Current and Resistance
+===================================================
+
+* Voltage is the energy carried by each charge, measured in volts.
+* Current is the amount of charge flowing, measured in amps.
+* Resistance is how difficult it is for current to flow, measured in ohms.
+* Copper wires are used because they have low resistance.
+* A resistor limits current to protect components such as LEDs.
+
+* **Key Terms:**
+
+  * **Voltage**: The amount of electric potential energy carried by each charge, measured in volts (V).
+  * **Current**: The amount of electric charge flowing through a circuit, measured in amps (A).
+  * **Resistance**: A measure of how difficult it is for current to flow, measured in ohms.
+  * **Resistor**: A component added to a circuit to increase resistance and reduce current.
+
+
+.. cloze::
+
+    1. Copper wires are used because they have low @@resistance@@.
+    2. @@Resistance@@ is how difficult it is for current to flow, measured in ohms.
+    3. @@Voltage@@ is the energy carried by each charge, measured in volts.
+    4. @@Current@@ is the amount of charge flowing, measured in amps.
+    5. A @@resistor@@ limits current to protect components such as LEDs.
+
+----
+
+Measuring Circuits
+===================================================
+
+* A voltmeter measures voltage and is connected in parallel.
+* An ammeter measures current and is connected in series.
+* A multimeter can measure voltage, current or resistance.
+
+* **Key Terms:**
+
+  * **Voltmeter**: An instrument that measures voltage and is connected in parallel.
+  * **Ammeter**: An instrument that measures current and is connected in series.
+  * **Multimeter**: An instrument that can measure voltage, current or resistance.
+
+
+.. cloze::
+
+    1. An @@ammeter@@ measures current and is connected in series.
+    2. A @@multimeter@@ can measure voltage, current or resistance.
+    3. A @@voltmeter@@ measures voltage and is connected in parallel.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Electric circuit@@: A closed loop that allows electricity to flow.
+    2. @@Electricity@@: The flow of charged particles, usually electrons.
+    3. @@Electrons@@: Tiny charged particles that flow through a conducting material.
+    4. @@Power supply@@: A device such as a battery that provides electrical energy to a circuit.
+    5. @@Load@@: Any electrical component that transforms electrical energy into other forms, such as a light bulb.
+    6. @@Conducting wires@@: Wires that connect the components of a circuit and carry the current.
+    7. @@Closed circuit@@: A circuit with an unbroken pathway so electrons can flow.
+    8. @@Open circuit@@: A circuit with a break in the pathway so electrons cannot flow.
+
+.. cloze::
+
+    1. @@Voltage@@: The amount of electric potential energy carried by each charge, measured in volts (V).
+    2. @@Current@@: The amount of electric charge flowing through a circuit, measured in amps (A).
+    3. @@Resistance@@: A measure of how difficult it is for current to flow, measured in ohms.
+    4. @@Resistor@@: A component added to a circuit to increase resistance and reduce current.
+    5. @@Voltmeter@@: An instrument that measures voltage and is connected in parallel.
+    6. @@Ammeter@@: An instrument that measures current and is connected in series.
+    7. @@Multimeter@@: An instrument that can measure voltage, current or resistance.
+

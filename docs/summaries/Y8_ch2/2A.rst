@@ -1,0 +1,100 @@
+===================================
+2A Discovering Cells
+===================================
+
+The Invention of the Microscope
+===================================================
+
+* A microscope is an instrument used to view objects too small to see with the naked eye.
+* Magnification makes an object appear larger than its actual size.
+* In 1665, Robert Hooke looked at cork and named the tiny room-like structures cells.
+* The microscope was developed through collaboration over many centuries.
+
+* **Key Terms:**
+
+  * **Microscope**: An instrument used to view small objects.
+  * **Magnification**: Making something appear larger than its actual size.
+  * **Microscopy**: The use of microscopes to view small objects.
+  * **Cells**: The smallest building blocks of a living organism.
+
+
+.. cloze::
+
+    1. Magnification makes an object appear @@larger@@ than its actual size.
+    2. In 1665, Robert Hooke looked at @@cork@@ and named the tiny room-like structures cells.
+    3. The microscope was developed through @@collaboration@@ over many centuries.
+    4. A @@microscope@@ is an instrument used to view objects too small to see with the naked eye.
+
+----
+
+Cell Theory
+===================================================
+
+* Cell theory states that all living things are made of one or more cells.
+* The cell is the basic unit of life.
+* All cells come from pre-existing cells.
+* Organisms made of one cell are unicellular; those made of many cells are multicellular.
+
+* **Key Terms:**
+
+  * **Cell Theory**: The idea that all living things are made of cells, cells are the basic unit of life and all cells come from pre-existing cells.
+  * **Unicellular**: Made up of only one cell.
+  * **Multicellular**: Made up of more than one cell.
+
+
+.. cloze::
+
+    1. Organisms made of one cell are @@unicellular@@; those made of many cells are multicellular.
+    2. Cell theory states that all living things are made of one or more @@cells@@.
+    3. The cell is the basic unit of @@life@@.
+    4. All cells come from @@pre-existing@@ cells.
+
+----
+
+Prokaryotic and Eukaryotic Cells
+===================================================
+
+* Prokaryotic cells are simple cells with no nucleus or membrane-bound organelles.
+* Bacteria are unicellular prokaryotes.
+* Eukaryotic cells have a nucleus and other membrane-bound organelles.
+* The nucleus houses the cell's genetic material.
+
+* **Key Terms:**
+
+  * **Prokaryotic Cells**: Simple cells that have no nucleus or membrane-bound organelles.
+  * **Eukaryotic Cells**: Cells that have a nucleus and other membrane-bound organelles.
+  * **Organelles**: Specialised cell structures, like tiny organs, with specific functions.
+  * **Nucleus**: An organelle in eukaryotic cells that houses the cell's genetic material.
+  * **Membrane**: A barrier that separates the inside of a cell or organelle from its surroundings.
+
+
+.. cloze::
+
+    1. Bacteria are unicellular @@prokaryotes@@.
+    2. @@Prokaryotic@@ cells are simple cells with no nucleus or membrane-bound organelles.
+    3. @@Eukaryotic@@ cells have a nucleus and other membrane-bound organelles.
+    4. The @@nucleus@@ houses the cell's genetic material.
+
+----
+
+Matching Exercise
+=================
+
+.. cloze::
+
+    1. @@Microscope@@: An instrument used to view small objects.
+    2. @@Magnification@@: Making something appear larger than its actual size.
+    3. @@Cells@@: The smallest building blocks of a living organism.
+    4. @@Microscopy@@: The use of microscopes to view small objects.
+    5. @@Cell theory@@: The idea that all living things are made of cells, cells are the basic unit of life and all cells come from pre-existing cells.
+    6. @@Prokaryotic cells@@: Simple cells that have no nucleus or membrane-bound organelles.
+
+.. cloze::
+
+    1. @@Eukaryotic cells@@: Cells that have a nucleus and other membrane-bound organelles.
+    2. @@Organelles@@: Specialised cell structures, like tiny organs, with specific functions.
+    3. @@Nucleus@@: An organelle in eukaryotic cells that houses the cell's genetic material.
+    4. @@Membrane@@: A barrier that separates the inside of a cell or organelle from its surroundings.
+    5. @@Unicellular@@: Made up of only one cell.
+    6. @@Multicellular@@: Made up of more than one cell.
+

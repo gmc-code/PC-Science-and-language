@@ -1,8 +1,9 @@
-======================================================================
-6B Energy Transfers & Transformations Jumblewords
-======================================================================
+=======================================================
+6B Energy transfers and transformations Jumblewords
+=======================================================
 
-Summary of Key Concepts 1
+
+Key Words 1
 =========================
 
 .. wordjumble::
@@ -14,11 +15,11 @@ Summary of Key Concepts 1
     :fit:
     :uppercase:
 
-    conservation transfer transformation changes moves
+    hairdryer battery system conservation
 
 ----
 
-Summary of Key Concepts 2
+Key Words 2
 =========================
 
 .. wordjumble::
@@ -30,5 +31,36 @@ Summary of Key Concepts 2
     :fit:
     :uppercase:
 
-    flow diagrams sankey input arrows
+    energy transfer transformation
 
+----
+
+Key Words 3
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    flow diagram input
+
+----
+
+Key Words 4
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    output sankey joule

@@ -1,55 +1,104 @@
-====================================================
-7C: Applications of Electric Circuits
-====================================================
+========================================
+7C Earthquakes, Tsunamis and Volcanoes
+========================================
 
-Summary of Key Concepts
-----------------------------------------
+Earthquakes
+===================================================
 
-* A sensor is a device that detects changes in the environment and converts them into an electrical signal.
-* Proximity sensors can detect the presence, absence, or distance of an object without touching it.
-* Ultrasonic sensors send out high-frequency sound waves and time the echo to measure the distance to obstacles, for example in self-driving cars.
-* Some infrared sensors send out an invisible infrared beam and detect it reflecting off nearby objects, as in automatic taps.
-* Security systems use passive infrared sensors, which detect the infrared given off by body heat.
-* A thermistor is a temperature-sensitive resistor whose resistance changes when the temperature changes.
-* Central heating systems use thermistors to detect temperature changes and control heating or cooling.
-* A photoresistor is a light-sensitive resistor whose resistance rises as the light gets dimmer.
-* Street lights use photoresistors to turn the light on automatically when the environment gets dark.
-* An electric circuit is a complete pathway for electric current.
+* Earthquakes happen when energy is suddenly released along a fault.
+* Energy travels through Earth as seismic waves.
+* Magnitude measures energy released, while intensity measures ground shaking.
+* A seismometer records the motion of the ground.
+* Australia has few big earthquakes because it is near the centre of its plate.
 
 * **Key Terms:**
 
-  * **Sensor**: A device that turns changes into electrical signals.
-  * **Thermistor**: A temperature-sensitive resistor.
-  * **Photoresistor**: A light-sensitive resistor.
-  * **Infrared**: Invisible light given off by warm objects.
+  * **Earthquake**: Shaking of Earth's surface caused by a sudden release of energy along a fault.
+  * **Fault**: A crack in Earth's lithosphere.
+  * **Seismic Waves**: Vibrations that travel through Earth and its crust.
+  * **Magnitude**: A measurement of the amount of energy released by an earthquake.
+  * **Intensity**: The level of ground shaking at a given location.
+  * **Intraplate**: Occurring in the interior of a tectonic plate.
+  * **Seismometer**: An instrument that records the motion of the ground.
 
-----
-
-Fill in the Blanks
-----------------------------------------
 
 .. cloze::
 
-   1. A @@sensor@@ is a device that detects changes in the environment and converts them into an @@electrical signal@@.
-   2. @@Proximity sensors@@ can detect the presence, absence, or @@distance@@ of an object without touching it.
-   3. @@Ultrasonic@@ sensors time sound echoes to measure distance, while some @@infrared@@ sensors send out an invisible beam.
-   4. A @@thermistor@@ is a temperature-sensitive resistor whose @@resistance@@ changes when temperature changes.
-   5. A @@photoresistor@@ changes its resistance to turn street lights on automatically when it gets @@dark@@.
+    1. Australia has few big earthquakes because it is near the @@centre@@ of its plate.
+    2. Earthquakes happen when energy is suddenly released along a @@fault@@.
+    3. A @@seismometer@@ records the motion of the ground.
+    4. @@Magnitude@@ measures energy released, while intensity measures ground shaking.
+    5. Energy travels through Earth as @@seismic@@ waves.
+
+----
+
+Tsunamis
+===================================================
+
+* A tsunami forms when a large volume of water is suddenly displaced.
+* Tsunamis are not caused by tides.
+* Tsunami waves slow down and grow taller in shallow water.
+
+* **Key Terms:**
+
+  * **Tsunami**: A series of powerful ocean waves caused when a large volume of water is suddenly displaced.
+
+
+.. cloze::
+
+    1. Tsunamis are not caused by @@tides@@.
+    2. Tsunami waves slow down and grow taller in @@shallow@@ water.
+    3. A tsunami forms when a large volume of water is suddenly @@displaced@@.
+
+----
+
+Volcanoes and Reducing Risk
+===================================================
+
+* A volcano is an opening where magma reaches the surface.
+* Magma that reaches the surface is called lava.
+* Hotspots form chains of volcanoes such as the Hawaiian Islands.
+* Monitoring and evacuation are the best ways to reduce volcanic risk.
+* A tuned mass damper reduces swaying in tall buildings.
+
+* **Key Terms:**
+
+  * **Volcano**: An opening in Earth's crust where magma reaches the surface.
+  * **Hotspot**: A place where magma rises through the middle of a tectonic plate.
+  * **Lava**: Molten rock that has reached Earth's surface.
+  * **Pyroclastic Flow**: A fast-moving cloud of hot gas, ash and rock from an eruption.
+  * **Tuned Mass Damper**: A heavy device in a tall building that opposes swaying during earthquakes and wind.
+
+
+.. cloze::
+
+    1. A tuned mass @@damper@@ reduces swaying in tall buildings.
+    2. A @@volcano@@ is an opening where magma reaches the surface.
+    3. Hotspots form chains of volcanoes such as the @@Hawaiian@@ Islands.
+    4. Magma that reaches the surface is called @@lava@@.
+    5. Monitoring and @@evacuation@@ are the best ways to reduce volcanic risk.
 
 ----
 
 Matching Exercise
-----------------------------------------
+=================
 
 .. cloze::
 
-   1. @@Sensor@@: A device that detects environment changes and sends an electrical signal.
-   2. @@Proximity Sensor@@: Detects objects or distance without needing physical contact.
-   3. @@Ultrasonic Sensor@@: Times sound echoes to measure distances to obstacles.
-   4. @@Infrared Sensor@@: Uses infrared light to detect objects or body heat.
-   5. @@Thermistor@@: A temperature-sensitive resistor used in central heating systems.
-   6. @@Photoresistor@@: A light-sensitive resistor used in automatic street lights.
-   7. @@Electric Circuit@@: A complete pathway through which electric current can flow.
+    1. @@Earthquake@@: Shaking of Earth's surface caused by a sudden release of energy along a fault.
+    2. @@Fault@@: A crack in Earth's lithosphere.
+    3. @@Seismic waves@@: Vibrations that travel through Earth and its crust.
+    4. @@Magnitude@@: A measurement of the amount of energy released by an earthquake.
+    5. @@Intensity@@: The level of ground shaking at a given location.
+    6. @@Intraplate@@: Occurring in the interior of a tectonic plate.
+    7. @@Seismometer@@: An instrument that records the motion of the ground.
 
+.. cloze::
 
+    1. @@Tsunami@@: A series of powerful ocean waves caused when a large volume of water is suddenly displaced.
+    2. @@Volcano@@: An opening in Earth's crust where magma reaches the surface.
+    3. @@Hotspot@@: A place where magma rises through the middle of a tectonic plate.
+    4. @@Lava@@: Molten rock that has reached Earth's surface.
+    5. @@Pyroclastic flow@@: A fast-moving cloud of hot gas, ash and rock from an eruption.
+    6. @@Tuned mass damper@@: A heavy device in a tall building that opposes swaying during earthquakes and wind.
 

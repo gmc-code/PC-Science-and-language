@@ -1,8 +1,9 @@
-======================================================================
-6C Waste Energy Worksheet Jumblewords
-======================================================================
+========================================
+6C Waste energy Jumblewords
+========================================
 
-Summary of Key Concepts 1
+
+Key Words 1
 =========================
 
 .. wordjumble::
@@ -14,11 +15,11 @@ Summary of Key Concepts 1
     :fit:
     :uppercase:
 
-    by-products input output useful waste
+    thermal camera insulation energy
 
 ----
 
-Summary of Key Concepts 2
+Key Words 2
 =========================
 
 .. wordjumble::
@@ -30,5 +31,20 @@ Summary of Key Concepts 2
     :fit:
     :uppercase:
 
-    efficient conduction convection radiation movement contact
+    waste efficient convection radiation
 
+----
+
+Key Words 3
+=========================
+
+.. wordjumble::
+    :keep-first:
+    :keep-last:
+    :letters: 2
+    :tiles:
+    :size: x-large
+    :fit:
+    :uppercase:
+
+    conduction incandescent globe
