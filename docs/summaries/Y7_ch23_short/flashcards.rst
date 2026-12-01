@@ -7,7 +7,7 @@ Y7 Ch 2 & 3 Flash Cards
    :shuffle:
    :theme: forest
    :new-per-session: 12
-   :sections: 2A, 2B, 2C, 2D, 3A, 3B, 3C, 3D, 3E
+   :sections: 1, 2, 3, 4, 5, 6, 7, 8, 9
 
    # 2A Introduction to Classification
    Sorting organisms into groups by shared features is called what? | Classification

@@ -9,6 +9,8 @@ Summary of Key Concepts 1
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
+    :uppercase:
 
     circuit conductor battery wires
 
@@ -22,6 +24,7 @@ Summary of Key Concepts 2
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
 
     voltage current resistance volts
 
@@ -34,5 +37,6 @@ Summary of Key Concepts 3
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
 
     voltmeter ammeter multimeter switch

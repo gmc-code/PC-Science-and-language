@@ -9,6 +9,8 @@ Understanding Food Chains
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
+    :uppercase:
 
     apex chain food level predator producer trophic
 
@@ -21,6 +23,7 @@ Energy Transfer and Trophic Pyramids
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
 
     consumer primary pyramid secondary trophic
 
@@ -33,5 +36,6 @@ Food Webs and Ecosystem Dynamics
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
 
     biodiverse cascade food keystone species trophic web

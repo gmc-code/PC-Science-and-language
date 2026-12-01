@@ -9,6 +9,8 @@ Introduction to Classification Keys
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
+    :uppercase:
 
     characteristics key
 
@@ -21,5 +23,6 @@ Types of Classification Keys
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
 
     branching circular dichotomous key polytomous tabular

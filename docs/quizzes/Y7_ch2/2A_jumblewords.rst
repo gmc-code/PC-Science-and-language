@@ -9,6 +9,8 @@ What is Classification?
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
+    :uppercase:
 
     classification organism species taxonomist taxonomy
 
@@ -21,5 +23,6 @@ Steps and Importance of Classification
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
 
     conservation endangered extinction similarities

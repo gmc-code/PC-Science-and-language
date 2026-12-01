@@ -9,6 +9,8 @@ Summary of Key Concepts 1
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
+    :uppercase:
 
     rating consumption power efficient kilowatt-hours watts
 
@@ -21,6 +23,7 @@ Summary of Key Concepts 2
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
 
     appliances passive solar thermal materials insulation
 

@@ -9,6 +9,8 @@ The Importance of Plants in Ecosystems
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
+    :uppercase:
 
     biodiversity erosion
 
@@ -21,6 +23,7 @@ Seasonal Patterns and Population Fluctuations
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
 
     aestivation hibernation migration
 
@@ -33,6 +36,7 @@ Ecosystem Regulation by Predators and Pollinators
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
 
     overgrazing pollinator predator
 
@@ -45,5 +49,6 @@ Human Impacts: Deforestation and Agriculture
     :keep-first:
     :keep-last:
     :letters: 2
+    :tiles:
 
     algal bloom deforestation eutrophication monoculture
