@@ -7,8 +7,7 @@ The aim is to help students develop their scientific literacy and communication 
 The resources include examples of how to apply these linguistic choices in various types of science writing.
 By using this resource dedicated to meaning making, students can improve their ability to communicate scientific ideas clearly and effectively.
 
-
-
+----
 
 Suggested reading
 --------------------
